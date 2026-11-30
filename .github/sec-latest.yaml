@@ -14988,6 +14988,7 @@
     CweIDs:
     - CWE-297
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     References:
@@ -15025,6 +15026,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     References:
@@ -15063,6 +15065,7 @@
     CweIDs:
     - CWE-400
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -15106,6 +15109,7 @@
     CweIDs:
     - CWE-295
     VendorSeverity:
+      azure: 1
       redhat: 2
       ubuntu: 2
     References:
@@ -27612,7 +27616,7 @@
     - CWE-908
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       azure: 2
       bitnami: 2
       oracle-oval: 3
@@ -27828,7 +27832,7 @@
     - CWE-416
     VendorSeverity:
       alma: 3
-      amazon: 3
+      amazon: 2
       azure: 2
       bitnami: 2
       oracle-oval: 3
@@ -28306,7 +28310,7 @@
     - CWE-770
     VendorSeverity:
       alma: 2
-      amazon: 1
+      amazon: 3
       azure: 2
       oracle-oval: 2
       redhat: 1
@@ -33731,7 +33735,7 @@
     - CWE-770
     VendorSeverity:
       alma: 2
-      amazon: 1
+      amazon: 3
       azure: 2
       oracle-oval: 2
       redhat: 1
@@ -35405,7 +35409,7 @@
     - CWE-770
     VendorSeverity:
       alma: 2
-      amazon: 1
+      amazon: 3
       azure: 2
       oracle-oval: 2
       redhat: 1
@@ -45050,7 +45054,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -45143,7 +45147,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -45314,7 +45318,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -45400,7 +45404,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -45580,7 +45584,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -46069,7 +46073,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -46387,7 +46391,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -46571,7 +46575,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -47198,7 +47202,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -47291,7 +47295,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -47462,7 +47466,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -47548,7 +47552,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -47728,7 +47732,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -47873,7 +47877,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -48191,7 +48195,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -48375,7 +48379,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -49002,7 +49006,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -49095,7 +49099,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -49266,7 +49270,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -49352,7 +49356,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -49532,7 +49536,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -49679,7 +49683,7 @@
     - CWE-189
     - CWE-190
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       ghsa: 1
       nvd: 2
       redhat: 2
@@ -50181,7 +50185,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -50499,7 +50503,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -50683,7 +50687,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -51310,7 +51314,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -51403,7 +51407,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -51574,7 +51578,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -51660,7 +51664,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -51840,7 +51844,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -52408,7 +52412,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -52726,7 +52730,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -52910,7 +52914,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -54483,7 +54487,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -54576,7 +54580,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -54747,7 +54751,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -54833,7 +54837,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -55013,7 +55017,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -55208,7 +55212,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -55526,7 +55530,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -55710,7 +55714,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -56380,7 +56384,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -56473,7 +56477,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -56644,7 +56648,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -56730,7 +56734,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -56910,7 +56914,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -58398,7 +58402,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -58491,7 +58495,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -58662,7 +58666,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -58748,7 +58752,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -58928,7 +58932,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -59578,7 +59582,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -59896,7 +59900,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -60080,7 +60084,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -60707,7 +60711,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -60800,7 +60804,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -60971,7 +60975,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -61057,7 +61061,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -61237,7 +61241,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -62147,7 +62151,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -62465,7 +62469,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -62649,7 +62653,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -63276,7 +63280,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -63369,7 +63373,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -63540,7 +63544,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -63626,7 +63630,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -63806,7 +63810,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -64295,7 +64299,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -64613,7 +64617,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -64797,7 +64801,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -65424,7 +65428,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -65517,7 +65521,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -65688,7 +65692,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -65774,7 +65778,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -65954,7 +65958,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -67138,7 +67142,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -67456,7 +67460,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -67640,7 +67644,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -69366,7 +69370,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -69459,7 +69463,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -69630,7 +69634,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -69716,7 +69720,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -69896,7 +69900,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
@@ -71215,7 +71219,7 @@
     CweIDs:
     - CWE-407
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 3
     CVSS:
@@ -71533,7 +71537,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -71717,7 +71721,7 @@
     CweIDs:
     - CWE-79
     VendorSeverity:
-      amazon: 3
+      amazon: 2
       azure: 2
       redhat: 2
     CVSS:
@@ -73523,7 +73527,7 @@
     - CWE-201
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 4
       azure: 2
       bitnami: 2
       photon: 2
@@ -73920,7 +73924,7 @@
     - CWE-675
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       azure: 3
       bitnami: 4
       redhat: 2
@@ -74013,7 +74017,7 @@
     - CWE-444
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 3
       photon: 3
       redhat: 2
@@ -74184,7 +74188,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       redhat: 2
       rocky: 3
@@ -74270,7 +74274,7 @@
     - CWE-79
     VendorSeverity:
       alma: 3
-      amazon: 2
+      amazon: 3
       bitnami: 2
       photon: 2
       redhat: 2
@@ -74450,7 +74454,7 @@
     - CWE-820
     VendorSeverity:
       alma: 2
-      amazon: 2
+      amazon: 3
       bitnami: 2
       oracle-oval: 2
       photon: 2
