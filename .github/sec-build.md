@@ -567,7 +567,7 @@
 │                        │       │                  https://linux.oracle.com/errata/ELSA-2026-98637.html         
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-94300              
 │                        │       │                  https://ubuntu.com/security/notices/USN-8969-1               
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-94300              
 │                        │       ├ PublishedDate   : 2026-10-21T13:21:08.67Z 
 │                        │       ╰ LastModifiedDate: 2026-10-26T21:10:00.17Z 
 │                        ├ [8]   ╭ VulnerabilityID : CVE-2026-96888 
@@ -848,7 +848,7 @@
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556415          
 │                        │       │                  https://creativecommons.org/licenses/by/4.0/                 
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19630
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94300
+│                        │       │                  https://www.openwall.com/lists/oss-security/2026/10/08/9     
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-96888
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97313
 │                        │       │                  https://downloads.isc.org/isc/bind9/9.20.30                  
@@ -1112,8 +1112,8 @@
 │                        │       │                  unt/src/context_mount.c#L892                               
 │                        │       │                  https://github.com/util-linux/util-linux/commit/1d14676ea70
 │                        │       │                  003e9f5b2a6a76af0cadb1190411a                              
-│                        │       │                  https://github.com/util-linux/util-linux/commit/a15c00a9e54
-│                        │       │                  5aa8b9cf6ec0f888ff6c7b3eaeedc                              
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548339        
+│                        │       │                                                                             
 │                        │       │                  https://github.com/util-linux/util-linux/commit/f57cea13083
 │                        │       │                  9c0af8dc0525274267ae4cfd66bbf                              
 │                        │       │                  https://github.com/util-linux/util-linux/security/advisorie
@@ -3124,8 +3124,8 @@
 │                        │       │                  708                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107
 │                        │       │                  778                                                        
-│                        │       │                  https://access.redhat.com/errata/RHSA-2026:60387           
-│                        │       │                                                                             
+│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107
+│                        │       │                  884                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111
 │                        │       │                  423                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-112
@@ -3248,7 +3248,7 @@
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478449        
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478672        
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478684        
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478792        
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548346        
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479209        
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479231        
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479331        
@@ -3362,7 +3362,7 @@
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99624           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99625           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99715           
-│                        │       │                  https://access.redhat.com/errata/RHSA-2026:99716           
+│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344        
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-112317     
 │                        │       │                  https://bugzilla.redhat.com/2478440                        
 │                        │       │                  https://bugzilla.redhat.com/2478445                        
@@ -3377,7 +3377,7 @@
 │                        │       │                  https://bugzilla.redhat.com/2479231                        
 │                        │       │                  https://bugzilla.redhat.com/2479331                        
 │                        │       │                  https://bugzilla.redhat.com/2479394                        
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548343        
+│                        │       │                  https://bugzilla.redhat.com/2479403                        
 │                        │       │                  https://bugzilla.redhat.com/2548262                        
 │                        │       │                  https://bugzilla.redhat.com/2548269                        
 │                        │       │                  https://bugzilla.redhat.com/2563453                        
@@ -4340,7 +4340,7 @@
 │                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478440                        
 │                        │       │                                                                             
-│                        │       │                  https://bugzilla.redhat.com/2478445                        
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:33160           
 │                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478446                        
 │                        │       │                                                                             
@@ -8342,7 +8342,8 @@
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
 │                        │       │                  CWE-297
-│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       ├ VendorSeverity   ╭ azure : 3 
+│                        │       │                  ├ redhat: 2 
 │                        │       │                  ╰ ubuntu: 2 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
@@ -8394,7 +8395,8 @@
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
 │                        │       │                  CWE-295
-│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       ├ VendorSeverity   ╭ azure : 2 
+│                        │       │                  ├ redhat: 2 
 │                        │       │                  ╰ ubuntu: 2 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
@@ -8450,7 +8452,8 @@
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
 │                        │       │                  CWE-400
-│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       ├ VendorSeverity   ╭ azure : 3 
+│                        │       │                  ├ redhat: 2 
 │                        │       │                  ╰ ubuntu: 2 
 │                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                        │       │                           │           :N/A:L 
@@ -8509,7 +8512,8 @@
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
 │                        │       │                  CWE-295
-│                        │       ├ VendorSeverity   ╭ redhat: 2 
+│                        │       ├ VendorSeverity   ╭ azure : 1 
+│                        │       │                  ├ redhat: 2 
 │                        │       │                  ╰ ubuntu: 2 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
@@ -9998,7 +10002,7 @@
 │                        │       │                  https://bugzilla.redhat.com/2479209                        
 │                        │       │                  https://bugzilla.redhat.com/2479231                        
 │                        │       │                  https://bugzilla.redhat.com/2479331                        
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839        
+│                        │       │                  https://bugzilla.redhat.com/2479394                        
 │                        │       │                  https://bugzilla.redhat.com/2479403                        
 │                        │       │                  https://bugzilla.redhat.com/2548262                        
 │                        │       │                  https://bugzilla.redhat.com/2548269                        
@@ -24735,7 +24739,7 @@
 │                        │       │                  ───────
 │                        │       │                  CWE-908
 │                        │       ├ VendorSeverity   ╭ alma       : 3 
-│                        │       │                  ├ amazon     : 3 
+│                        │       │                  ├ amazon     : 2 
 │                        │       │                  ├ azure      : 2 
 │                        │       │                  ├ bitnami    : 2 
 │                        │       │                  ├ oracle-oval: 3 
@@ -25024,7 +25028,7 @@
 │                        │       │                  ───────
 │                        │       │                  CWE-416
 │                        │       ├ VendorSeverity   ╭ alma       : 3 
-│                        │       │                  ├ amazon     : 3 
+│                        │       │                  ├ amazon     : 2 
 │                        │       │                  ├ azure      : 2 
 │                        │       │                  ├ bitnami    : 2 
 │                        │       │                  ├ oracle-oval: 3 
@@ -32317,7 +32321,7 @@
 │                              │                  CWE-362
 │                              │                  CWE-820
 │                              ├ VendorSeverity   ╭ alma       : 2 
-│                              │                  ├ amazon     : 2 
+│                              │                  ├ amazon     : 3 
 │                              │                  ├ bitnami    : 2 
 │                              │                  ├ oracle-oval: 2 
 │                              │                  ├ photon     : 2 
@@ -32683,7 +32687,7 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 3 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -33041,7 +33045,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -33250,7 +33254,7 @@
 │                        │      ├ CweIDs                 
 │                        │      │                  ──────
 │                        │      │                  CWE-79
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 2 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -33952,7 +33956,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -34056,7 +34060,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -34239,7 +34243,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -34330,7 +34334,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -34531,7 +34535,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -34659,7 +34663,7 @@
 │      ╰ Vulnerabilities ╭ [0] ╭ VulnerabilityID : CVE-2026-78661 
 │                        │     ├ VendorIDs                    
 │                        │     │                  ────────────
-│                        │     │                  GO-2026-6809
+│                        │     │                  GO-2026-6860
 │                        │     ├ PkgID           : golang.org/x/net@v0.61.0 
 │                        │     ├ PkgName         : golang.org/x/net 
 │                        │     ├ PkgIdentifier    ╭ PURL: pkg:golang/golang.org/x/net@v0.61.0 
@@ -34692,7 +34696,7 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 3 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -34749,7 +34753,7 @@
 │                        │     ├ CweIDs                 
 │                        │     │                  ──────
 │                        │     │                  CWE-79
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 2 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L
@@ -34874,7 +34878,7 @@
 │                              │                  CWE-362
 │                              │                  CWE-820
 │                              ├ VendorSeverity   ╭ alma       : 2 
-│                              │                  ├ amazon     : 2 
+│                              │                  ├ amazon     : 3 
 │                              │                  ├ bitnami    : 2 
 │                              │                  ├ oracle-oval: 2 
 │                              │                  ├ photon     : 2 
@@ -35315,7 +35319,7 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 3 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -35372,7 +35376,7 @@
 │                        │     ├ CweIDs                 
 │                        │     │                  ──────
 │                        │     │                  CWE-79
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 2 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L
@@ -35497,7 +35501,7 @@
 │                              │                  CWE-362
 │                              │                  CWE-820
 │                              ├ VendorSeverity   ╭ alma       : 2 
-│                              │                  ├ amazon     : 2 
+│                              │                  ├ amazon     : 3 
 │                              │                  ├ bitnami    : 2 
 │                              │                  ├ oracle-oval: 2 
 │                              │                  ├ photon     : 2 
@@ -35636,7 +35640,7 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 3 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -35693,7 +35697,7 @@
 │                        │     ├ CweIDs                 
 │                        │     │                  ──────
 │                        │     │                  CWE-79
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 2 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L
@@ -35818,7 +35822,7 @@
 │                              │                  CWE-362
 │                              │                  CWE-820
 │                              ├ VendorSeverity   ╭ alma       : 2 
-│                              │                  ├ amazon     : 2 
+│                              │                  ├ amazon     : 3 
 │                              │                  ├ bitnami    : 2 
 │                              │                  ├ oracle-oval: 2 
 │                              │                  ├ photon     : 2 
@@ -35875,7 +35879,7 @@
 │                              │                  https://errata.rockylinux.org/RLSA-2026:102586               
 │                              │                  https://go.dev/cl/862185                                     
 │                              │                  https://go.dev/issue/82563                                   
-│                              │                  https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM    
+│                              │                  https://bugzilla.redhat.com/show_bug.cgi?id=2521999          
 │                              │                  https://linux.oracle.com/cve/CVE-2026-97054.html             
 │                              │                  https://linux.oracle.com/errata/ELSA-2026-102592.html        
 │                              │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97054              
@@ -36000,7 +36004,7 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 3 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -36271,7 +36275,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:90424              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
 │                        │      │                  https://bugzilla.redhat.com/2528050                           
-│                        │      │                  https://bugzilla.redhat.com/2548334                           
+│                        │      │                  https://bugzilla.redhat.com/2548344                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
@@ -36358,7 +36362,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -36567,7 +36571,7 @@
 │                        │      ├ CweIDs                 
 │                        │      │                  ──────
 │                        │      │                  CWE-79
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 2 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -36730,9 +36734,9 @@
 │                        │      │                   small ranges, FileServer(FS), ServeContent, and
 │                        │      │                   ServeFile(FS) can consume an excessive amount of CPU. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                  
-│                        │      │                  ───────
-│                        │      │                  CWE-770
+│                        │      ├ CweIDs                                                       
+│                        │      │                  ────────────────────────────────────────────
+│                        │      │                  https://creativecommons.org/licenses/by/4.0/
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 3 
@@ -36847,7 +36851,7 @@
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838           
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-105712              
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
@@ -37046,7 +37050,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94439 
-│                        │      │                  https://bugzilla.redhat.com/2548262                           
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
@@ -37316,7 +37320,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -37420,7 +37424,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -37434,7 +37438,7 @@
 │                        │      │                            ╰ V3Score : 6.5 
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-94439         
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
 │                        │      │                  https://bugzilla.redhat.com/2548336                           
@@ -37530,7 +37534,7 @@
 │                        │      │                            ╰ V3Score : 7.5 
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:98502              
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94439 
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-94440         
 │                        │      │                  https://bugzilla.redhat.com/2515815                           
 │                        │      │                  https://bugzilla.redhat.com/2515827                           
@@ -37603,7 +37607,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -37631,7 +37635,7 @@
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548341           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548342           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548343           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-112319
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548345           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548346           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548347           
@@ -37694,7 +37698,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -37852,7 +37856,7 @@
 │                        │      │                  https://go.dev/issue/81867                                    
 │                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI     
 │                        │      │                  https://groups.google.com/g/golang-announce/c/ZPwCyRUuGBs     
-│                        │      │                  https://groups.google.com/g/golang-announce/c/1y3fb2np35U     
+│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97032               
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-6617                          
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97032               
 │                        │      │                  https://www.openwall.com/lists/oss-security/2026/10/08/9      
@@ -37895,7 +37899,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -38704,7 +38708,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -38808,7 +38812,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -38855,7 +38859,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-5932                          
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
@@ -38991,7 +38995,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -39082,7 +39086,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -39230,7 +39234,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
+│                        │      │                  CWE-367                                                       
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-86196.html           
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
@@ -39283,7 +39287,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -39478,7 +39482,7 @@
 │                        │     ├ CweIDs                  
 │                        │     │                  ───────
 │                        │     │                  CWE-407
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 3 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N
@@ -39535,7 +39539,7 @@
 │                        │     ├ CweIDs                 
 │                        │     │                  ──────
 │                        │     │                  CWE-79
-│                        │     ├ VendorSeverity   ╭ amazon: 3 
+│                        │     ├ VendorSeverity   ╭ amazon: 2 
 │                        │     │                  ├ azure : 2 
 │                        │     │                  ╰ redhat: 2 
 │                        │     ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L
@@ -39660,7 +39664,7 @@
 │                              │                  CWE-362
 │                              │                  CWE-820
 │                              ├ VendorSeverity   ╭ alma       : 2 
-│                              │                  ├ amazon     : 2 
+│                              │                  ├ amazon     : 3 
 │                              │                  ├ bitnami    : 2 
 │                              │                  ├ oracle-oval: 2 
 │                              │                  ├ photon     : 2 
@@ -39874,13 +39878,13 @@
 │                        │      │                  https://bugzilla.redhat.com/2467822                         
 │                        │      │                  https://bugzilla.redhat.com/2485356                         
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467822         
-│                        │      │                  https://bugzilla.redhat.com/2556068                         
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2485356         
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3381
 │                        │      │                  1                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-4156
 │                        │      │                  7                                                           
-│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-97562.html         
+│                        │      │                  https://linux.oracle.com/cve/CVE-2024-52005.html            
 │                        │      │                                                                              
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:97562               
 │                        │      │                                                                              
@@ -40038,7 +40042,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://security.access.redhat.com/data/csaf/v2/vex/2026/cve
 │                        │      │                  -2026-33997.json                                            
-│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-33997             
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827         
 │                        │      ├ PublishedDate   : 2026-03-31T03:15:57.523Z 
 │                        │      ╰ LastModifiedDate: 2026-09-09T13:19:32.963Z 
 │                        ├ [4]  ╭ VulnerabilityID : CVE-2026-41568 
@@ -40297,7 +40301,7 @@
 │                        │      │                  ────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-128085      
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-128085             
-│                        │      │                  https://github.com/open-telemetry/opentelemetry-go          
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336         
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/commit/01
 │                        │      │                  7b08c7f1018b619991aaf6b2299d4beb9da1d3                      
 │                        │      │                  https://github.com/open-telemetry/opentelemetry-go/releases/
@@ -40459,8 +40463,8 @@
 │                        │      ├ Severity        : HIGH 
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
-│                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      │                  CWE-61 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 3 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -40818,7 +40822,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -41027,7 +41031,7 @@
 │                        │      ├ CweIDs                 
 │                        │      │                  ──────
 │                        │      │                  CWE-79
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 2 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -41191,7 +41195,7 @@
 │                        │      │                  https://go.dev/cl/847309                                      
 │                        │      │                  https://go.dev/issue/81858                                    
 │                        │      │                  https://groups.google.com/g/golang-announce/c/U2fTuyDJznI     
-│                        │      │                  https://linux.oracle.com/cve/CVE-2026-78667.html              
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548342           
 │                        │      │                  https://linux.oracle.com/errata/ELSA-2026-98610.html          
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78667               
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-6609                          
@@ -41273,8 +41277,8 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78659 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78660 
+│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-93617.html           
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
 │                        │      │                  https://github.com/golang/go/issues/81742                     
 │                        │      │                  https://go.dev/cl/847186                                      
 │                        │      │                  https://go.dev/cl/847308                                      
@@ -41729,7 +41733,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -41833,7 +41837,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -42016,7 +42020,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -42107,7 +42111,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -42308,7 +42312,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -42485,10 +42489,10 @@
 │                        │      │                  ────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-95839       
 │                        │      │                  https://github.com/containerd/containerd                    
+│                        │      │                  https://github.com/containerd/containerd/commit/20a3b3139065
+│                        │      │                  3d7a83fdaeb0c318b01a263c9d9a                                
 │                        │      │                  https://lists.debian.org/debian-security-announce/2026/msg00
 │                        │      │                  526.html                                                    
-│                        │      │                  https://github.com/containerd/containerd/commit/2181d7baa2a3
-│                        │      │                  03ea2082e5c0f1a7697787b61ef2                                
 │                        │      │                  https://github.com/containerd/containerd/commit/2455fec2f7bf
 │                        │      │                  a63adb1f993c63ba0cea9cdedb8c                                
 │                        │      │                  https://github.com/containerd/containerd/commit/a2eb01f667b3
@@ -42730,7 +42734,7 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 3 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -43088,7 +43092,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -43297,7 +43301,7 @@
 │                        │      ├ CweIDs                 
 │                        │      │                  ──────
 │                        │      │                  CWE-79
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 2 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -43999,7 +44003,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -44103,7 +44107,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -44118,9 +44122,9 @@
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-94439         
-│                        │      │                  https://bugzilla.redhat.com/2548334                           
-│                        │      │                  https://bugzilla.redhat.com/2548336                           
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:90424              
+│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-78660         
+│                        │      │                  https://bugzilla.redhat.com/2528050                           
 │                        │      │                  https://bugzilla.redhat.com/2548344                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
@@ -44286,7 +44290,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -44301,7 +44305,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:86196              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-94448         
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
+│                        │      │                  https://bugzilla.redhat.com/2548336                           
 │                        │      │                  https://bugzilla.redhat.com/2548344                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
@@ -44377,7 +44381,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -44578,7 +44582,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -44706,7 +44710,7 @@
 │      ╰ Vulnerabilities ╭ [0]  ╭ VulnerabilityID : CVE-2026-95837 
 │                        │      ├ VendorIDs                           
 │                        │      │                  ───────────────────
-│                        │      │                  GHSA-p7v4-vr35-mj6f
+│                        │      │                  CWE-476            
 │                        │      ├ PkgID           : github.com/containerd/containerd/v2@v2.2.5 
 │                        │      ├ PkgName         : github.com/containerd/containerd/v2 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/github.com/containerd/containerd/v2@v2.2.5 
@@ -45049,10 +45053,10 @@
 │                        │      │                   issue is fixed in versions 1.7.35, 2.0.12, 2.2.8, and
 │                        │      │                   2.3.5. 
 │                        │      ├ Severity        : MEDIUM 
-│                        │      ├ CweIDs                       
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-6612
-│                        │      │                  CWE-407     
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-400
+│                        │      │                  CWE-407
 │                        │      ├ VendorSeverity   ╭ azure : 1 
 │                        │      │                  ├ ghsa  : 2 
 │                        │      │                  ╰ redhat: 1 
@@ -45632,7 +45636,7 @@
 │                        │      │                  ──────────────────────────────────────────────────────────────
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:90424              
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-56855         
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
+│                        │      │                  https://bugzilla.redhat.com/2528050                           
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2402034           
@@ -45872,7 +45876,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43038            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43052            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43692            
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:99716            
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:44622            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:44624            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:46395            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:47149            
@@ -46119,7 +46123,7 @@
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
 │                        │      │                  CWE-407
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 3 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -46477,7 +46481,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -46686,7 +46690,7 @@
 │                        │      ├ CweIDs                 
 │                        │      │                  ──────
 │                        │      │                  CWE-79
-│                        │      ├ VendorSeverity   ╭ amazon: 3 
+│                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ azure : 2 
 │                        │      │                  ╰ redhat: 2 
 │                        │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -46982,7 +46986,7 @@
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-8444
 │                        │      │                  5                                                           
-│                        │      │                  https://creativecommons.org/licenses/by/4.0/                
+│                        │      │                  https://errata.almalinux.org/9/ALSA-2026-76744.html         
 │                        │      │                                                                              
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:95272               
 │                        │      │                                                                              
@@ -47815,7 +47819,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
 │                        │      │                  https://errata.almalinux.org/9/ALSA-2026-98449.html           
-│                        │      │                  https://bugzilla.redhat.com/2569161                           
+│                        │      │                  https://errata.rockylinux.org/RLSA-2026:98479                 
 │                        │      │                  https://go.dev/cl/807100                                      
 │                        │      │                  https://go.dev/issue/80435                                    
 │                        │      │                  https://groups.google.com/g/golang-announce/c/94pEornpRlI     
@@ -47968,7 +47972,7 @@
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548344           
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
+│                        │      │                  http://www.openwall.com/lists/oss-security/2026/11/04/12      
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                  
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
@@ -48039,7 +48043,7 @@
 │                        │      │                            ╰ V3Score : 7.5 
 │                        │      ├ References                                                                     
 │                        │      │                  ──────────────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/errata/RHSA-2026:98502              
+│                        │      │                  https://github.com/util-linux/util-linux                      
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-56862         
 │                        │      │                  https://bugzilla.redhat.com/2515815                           
 │                        │      │                  https://bugzilla.redhat.com/2515827                           
@@ -48690,7 +48694,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-675
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ azure  : 3 
 │                        │      │                  ├ bitnami: 4 
 │                        │      │                  ├ redhat : 2 
@@ -48794,7 +48798,7 @@
 │                        │      │                  ───────
 │                        │      │                  CWE-444
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
 │                        │      │                  ├ photon : 3 
 │                        │      │                  ├ redhat : 2 
@@ -48977,7 +48981,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ redhat : 2 
 │                        │      │                  ╰ rocky  : 3 
@@ -49068,7 +49072,7 @@
 │                        │      │                  ──────
 │                        │      │                  CWE-79
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
-│                        │      │                  ├ amazon : 2 
+│                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 2 
 │                        │      │                  ├ photon : 2 
 │                        │      │                  ├ redhat : 2 
@@ -49269,7 +49273,7 @@
 │                        │      │                  CWE-362
 │                        │      │                  CWE-820
 │                        │      ├ VendorSeverity   ╭ alma       : 2 
-│                        │      │                  ├ amazon     : 2 
+│                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ bitnami    : 2 
 │                        │      │                  ├ oracle-oval: 2 
 │                        │      │                  ├ photon     : 2 
@@ -50435,7 +50439,7 @@
                          ├ [13] ╭ VulnerabilityID : CVE-2026-128085 
                          │      ├ VendorIDs                           
                          │      │                  ───────────────────
-                         │      │                  GHSA-q7gw-24fr-5p69
+                         │      │                  CWE-59             
                          │      ├ PkgID           : go.opentelemetry.io/otel/trace@v1.44.0 
                          │      ├ PkgName         : go.opentelemetry.io/otel/trace 
                          │      ├ PkgIdentifier    ╭ PURL: pkg:golang/go.opentelemetry.io/otel/trace@v1.44.0 
@@ -50829,60 +50833,33 @@
                          │      │                  https://access.redhat.com/errata/RHSA-2026:67160            
                          │      │                  https://access.redhat.com/errata/RHSA-2026:67287            
                          │      │                  https://access.redhat.com/errata/RHSA-2026:67319            
-                         │      │                  https://www.vulncheck.com/advisories/libexpat-through-2.9.0-
-                         │      │                  integer-overflow-in-storeatts-via-attindex-and-nprefixes    
+                         │      │                  https://access.redhat.com/errata/RHSA-2026:67517            
                          │      │                  https://access.redhat.com/errata/RHSA-2026:68504            
-                         │      │                                                                              
                          │      │                  https://access.redhat.com/security/cve/CVE-2026-39821       
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2467809                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2467820                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2480756                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2484204                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515815                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515820                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515827                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515838                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515839                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/2515840                         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456333         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2456339         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467809         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467820         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2467822         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2480756         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2484204         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515820         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515838         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839         
-                         │      │                                                                              
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515840         
-                         │      │                                                                              
                          │      │                  https://creativecommons.org/licenses/by/4.0/                
-                         │      │                                                                              
                          │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3228
                          │      │                  0                                                           
                          │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3228
@@ -51033,7 +51010,7 @@
                          │      ├ CweIDs                  
                          │      │                  ───────
                          │      │                  CWE-407
-                         │      ├ VendorSeverity   ╭ amazon: 3 
+                         │      ├ VendorSeverity   ╭ amazon: 2 
                          │      │                  ├ azure : 2 
                          │      │                  ╰ redhat: 3 
                          │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
@@ -51391,7 +51368,7 @@
                          │      │                  ───────
                          │      │                  CWE-675
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 3 
                          │      │                  ├ azure  : 3 
                          │      │                  ├ bitnami: 4 
                          │      │                  ├ redhat : 2 
@@ -51531,7 +51508,7 @@
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548346           
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548347           
                          │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2556068           
-                         │      │                  https://creativecommons.org/licenses/by/4.0/                  
+                         │      │                  https://bugzilla.redhat.com/2478792                           
                          │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111943
                          │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56866 
                          │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78659 
@@ -51600,7 +51577,7 @@
                          │      ├ CweIDs                 
                          │      │                  ──────
                          │      │                  CWE-79
-                         │      ├ VendorSeverity   ╭ amazon: 3 
+                         │      ├ VendorSeverity   ╭ amazon: 2 
                          │      │                  ├ azure : 2 
                          │      │                  ╰ redhat: 2 
                          │      ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:
@@ -51706,7 +51683,7 @@
                          │      │                           ╰ V3Score : 7.5 
                          │      ├ References                                                                    
                          │      │                  ─────────────────────────────────────────────────────────────
-                         │      │                  https://access.redhat.com/errata/RHSA-2026:70201             
+                         │      │                  https://bugzilla.redhat.com/2569161                          
                          │      │                  https://access.redhat.com/security/cve/CVE-2026-56852        
                          │      │                  https://bugzilla.redhat.com/2456335                          
                          │      │                  https://bugzilla.redhat.com/2467809                          
@@ -53020,7 +52997,7 @@
                          │      │                  ──────────────────────────────────────────────────────────────
                          │      │                  https://access.redhat.com/errata/RHSA-2026:98502              
                          │      │                  https://access.redhat.com/security/cve/CVE-2026-56853         
-                         │      │                  https://bugzilla.redhat.com/2478446                           
+                         │      │                  https://bugzilla.redhat.com/2515815                           
                          │      │                  https://bugzilla.redhat.com/2515827                           
                          │      │                  https://bugzilla.redhat.com/2515839                           
                          │      │                  https://bugzilla.redhat.com/2548334                           
@@ -53676,7 +53653,7 @@
                          │      │                  ───────
                          │      │                  CWE-201
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 4 
                          │      │                  ├ azure  : 2 
                          │      │                  ├ bitnami: 2 
                          │      │                  ├ photon : 2 
@@ -54126,7 +54103,7 @@
                          │      │                  ───────
                          │      │                  CWE-675
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 3 
                          │      │                  ├ azure  : 3 
                          │      │                  ├ bitnami: 4 
                          │      │                  ├ redhat : 2 
@@ -54230,7 +54207,7 @@
                          │      │                  ───────
                          │      │                  CWE-444
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 3 
                          │      │                  ├ bitnami: 3 
                          │      │                  ├ photon : 3 
                          │      │                  ├ redhat : 2 
@@ -54413,7 +54390,7 @@
                          │      │                  ──────
                          │      │                  CWE-79
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 3 
                          │      │                  ├ bitnami: 2 
                          │      │                  ├ redhat : 2 
                          │      │                  ╰ rocky  : 3 
@@ -54504,7 +54481,7 @@
                          │      │                  ──────
                          │      │                  CWE-79
                          │      ├ VendorSeverity   ╭ alma   : 3 
-                         │      │                  ├ amazon : 2 
+                         │      │                  ├ amazon : 3 
                          │      │                  ├ bitnami: 2 
                          │      │                  ├ photon : 2 
                          │      │                  ├ redhat : 2 
@@ -54705,7 +54682,7 @@
                          │      │                  CWE-362
                          │      │                  CWE-820
                          │      ├ VendorSeverity   ╭ alma       : 2 
-                         │      │                  ├ amazon     : 2 
+                         │      │                  ├ amazon     : 3 
                          │      │                  ├ bitnami    : 2 
                          │      │                  ├ oracle-oval: 2 
                          │      │                  ├ photon     : 2 
