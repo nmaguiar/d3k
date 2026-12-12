@@ -3421,6 +3421,288 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-92392
     PublishedDate: '2026-10-14T08:17:05.997Z'
     LastModifiedDate: '2026-10-18T23:16:57.163Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:35f8b120d22092f7be72c3b0d2f2e5f3a658e6b339138ef53285493175ab2cb5
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:452164275fae18c032d0289e2c7d585e3638b7df2e7d1e380824aa9aea852329
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111482
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111482
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:67506fe8f85f013e7d01f2652d58f302b1fcf869c901244c486fb1ac71016b59
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111482.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111482
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:52051d84f4f94e0e24c49a4f03ae3c8e1a9eef2445eaab1ab86c16afdf8a2dc4
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:2734481d48a4c531b3b6e72ddbb86662fdab7a053f51edaff1a52c46586b9190
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:6223992810398399e1afccf6194b7fa30b8f9bf11c615a18f7d2af9c5e71b22c
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5aff589b0e2ea82f2a0a3ebaeff4dfdcce07c7a5ad1967603ba0ae25c13ab716
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:92982646403b15931b3d61abfa833d6c8e5ca53b7c7256744578aec51fef2b8a
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:86fb382000608ec5128391317ec9d017716c54fadcaafe0479a8f2784108705b
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:08caacd1d9ea5913d5c9b2f8682b11ff08c295b95d6ce09c2788854a72bb6c8c
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: curl@8.18.0-1ubuntu2.4
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/curl@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: b03c5c9c9edf9b21
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:44e6b8e049164e0b26252169c4fd0a53998c2574e53360cf14b18d4d36da8f8a
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
   - VulnerabilityID: CVE-2026-13608
     PkgID: curl@8.18.0-1ubuntu2.4
     PkgName: curl
@@ -6277,7 +6559,8 @@
       PURL: pkg:deb/ubuntu/gcc-16-base@16-20260322-1ubuntu1?arch=amd64&distro=ubuntu-26.04
       UID: fc14086f83ed48ce
     InstalledVersion: 16-20260322-1ubuntu1
-    Status: affected
+    FixedVersion: 16-20260322-1ubuntu1.1
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -6371,6 +6654,7 @@
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://ubuntu.com/security/notices/USN-9787-1
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
     LastModifiedDate: '2026-12-11T12:19:54.56Z'
@@ -6768,7 +7052,6 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:ed908b9ed31cd3040dafd5ce24e491cadbf99f6a84cb29d5428b723d5444fa38
-    Title: Git for Windows is the Windows port of Git. From 2.44.0.windows.1 ...
     Description: Git for Windows is the Windows port of Git. From 2.44.0.windows.1 until 2.55.0.windows.3, the git-credential-wincred store operation in contrib/credential/wincred/git-credential-wincred.c uses _scwprintf() to size a formatted wide-character credential buffer without space for the terminating NUL when both password and oauth_refresh_token are present. The operation also passes a byte count to _snwprintf_s() where a wide-character count is required, allowing the terminator to be written one WCHAR past the heap allocation before CredWriteW() persists the credential. The resulting fixed two-byte NUL overwrite can terminate the helper with Windows heap-corruption status and can cause git credential approve to report success even though the OAuth credential was not stored. This issue is fixed in version 2.55.0.windows.3.
     Severity: MEDIUM
     CweIDs:
@@ -7013,6 +7296,184 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-113408
     PublishedDate: '2026-11-12T07:16:45.597Z'
     LastModifiedDate: '2026-11-17T17:17:49.15Z'
+  - VulnerabilityID: CVE-2026-114466
+    PkgID: git@1:2.53.0-1ubuntu1
+    PkgName: git
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git@2.53.0-1ubuntu1?arch=amd64&distro=ubuntu-26.04&epoch=1
+      UID: 3f026353502fa35c
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114466
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:3318c14138bedf342c92e584f33f258e88fef5bc65e4e1d73259dc655d609698
+    Title: 'git: git: Arbitrary file system access via fast-import features'
+    Description: Arbitrary data can be read or written through git-fast-import(1) and git-fast-export(1) features not marked unsafe
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1220
+    VendorSeverity:
+      alma: 3
+      amazon: 3
+      azure: 2
+      bitnami: 2
+      oracle-oval: 3
+      photon: 2
+      redhat: 3
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 4.4
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.8
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:104820
+    - https://access.redhat.com/security/cve/CVE-2026-114466
+    - https://bugzilla.redhat.com/2567365
+    - https://bugzilla.redhat.com/2567370
+    - https://bugzilla.redhat.com/2567428
+    - https://bugzilla.redhat.com/2567429
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567365
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567370
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567428
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567429
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105437
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111760
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114466
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114467
+    - https://errata.almalinux.org/9/ALSA-2026-104820.html
+    - https://errata.rockylinux.org/RLSA-2026:104820
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/812
+    - https://linux.oracle.com/cve/CVE-2026-114466.html
+    - https://linux.oracle.com/errata/ELSA-2026-104820.html
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114466
+    - https://www.cve.org/CVERecord?id=CVE-2026-114466
+    PublishedDate: '2026-11-12T14:17:23.203Z'
+    LastModifiedDate: '2026-11-17T17:17:49.26Z'
+  - VulnerabilityID: CVE-2026-114467
+    PkgID: git@1:2.53.0-1ubuntu1
+    PkgName: git
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git@2.53.0-1ubuntu1?arch=amd64&distro=ubuntu-26.04&epoch=1
+      UID: 3f026353502fa35c
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114467
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:bc28f13ef925f60fba62f6a87f85732ab3d04be35972396e7d65efcf96dd07f6
+    Title: 'git: git: Denial of service via commit messages with multiple GPG signatures'
+    Description: Out-of-bounds write possible in Git when git-merge(1) used on tag with more than two GPG signatures
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 3
+      amazon: 3
+      bitnami: 1
+      oracle-oval: 3
+      photon: 1
+      redhat: 2
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L
+        V3Score: 3.3
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:104820
+    - https://access.redhat.com/security/cve/CVE-2026-114467
+    - https://bugzilla.redhat.com/2567365
+    - https://bugzilla.redhat.com/2567370
+    - https://bugzilla.redhat.com/2567428
+    - https://bugzilla.redhat.com/2567429
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567365
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567370
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567428
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567429
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105437
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111760
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114466
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114467
+    - https://errata.almalinux.org/9/ALSA-2026-104820.html
+    - https://errata.rockylinux.org/RLSA-2026:104820
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/810
+    - https://linux.oracle.com/cve/CVE-2026-114467.html
+    - https://linux.oracle.com/errata/ELSA-2026-104820.html
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114467
+    - https://www.cve.org/CVERecord?id=CVE-2026-114467
+    PublishedDate: '2026-11-12T14:17:23.36Z'
+    LastModifiedDate: '2026-11-17T17:17:49.37Z'
+  - VulnerabilityID: CVE-2026-114469
+    PkgID: git@1:2.53.0-1ubuntu1
+    PkgName: git
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git@2.53.0-1ubuntu1?arch=amd64&distro=ubuntu-26.04&epoch=1
+      UID: 3f026353502fa35c
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114469
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ef41ba86861cbd78cdffb0833ad28211c610d9f236ad850762bc924a62a085c6
+    Title: 'git: git: Denial of Service via binary patch size validation bypass'
+    Description: Out-of-bounds read can crash git-apply(1) when binary patch inflates to very large size
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 3
+      bitnami: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
+        V3Score: 4.4
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-114469
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/811
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114469
+    - https://www.cve.org/CVERecord?id=CVE-2026-114469
+    PublishedDate: '2026-11-12T14:17:23.5Z'
+    LastModifiedDate: '2026-11-17T17:17:49.477Z'
   - VulnerabilityID: CVE-2024-52005
     PkgID: git-man@1:2.53.0-1ubuntu1
     PkgName: git-man
@@ -7094,7 +7555,6 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:099baafd9744b09935defdfba83c791737eec9667085e98ec3be4604120b34e4
-    Title: Git for Windows is the Windows port of Git. From 2.44.0.windows.1 ...
     Description: Git for Windows is the Windows port of Git. From 2.44.0.windows.1 until 2.55.0.windows.3, the git-credential-wincred store operation in contrib/credential/wincred/git-credential-wincred.c uses _scwprintf() to size a formatted wide-character credential buffer without space for the terminating NUL when both password and oauth_refresh_token are present. The operation also passes a byte count to _snwprintf_s() where a wide-character count is required, allowing the terminator to be written one WCHAR past the heap allocation before CredWriteW() persists the credential. The resulting fixed two-byte NUL overwrite can terminate the helper with Windows heap-corruption status and can cause git credential approve to report success even though the OAuth credential was not stored. This issue is fixed in version 2.55.0.windows.3.
     Severity: MEDIUM
     CweIDs:
@@ -7339,6 +7799,184 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-113408
     PublishedDate: '2026-11-12T07:16:45.597Z'
     LastModifiedDate: '2026-11-17T17:17:49.15Z'
+  - VulnerabilityID: CVE-2026-114466
+    PkgID: git-man@1:2.53.0-1ubuntu1
+    PkgName: git-man
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git-man@2.53.0-1ubuntu1?arch=all&distro=ubuntu-26.04&epoch=1
+      UID: a19d1931460c0147
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114466
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:80d91349067947cff2fc47326cc1a146ff0b40a996737b2c40d34a568dd660bb
+    Title: 'git: git: Arbitrary file system access via fast-import features'
+    Description: Arbitrary data can be read or written through git-fast-import(1) and git-fast-export(1) features not marked unsafe
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1220
+    VendorSeverity:
+      alma: 3
+      amazon: 3
+      azure: 2
+      bitnami: 2
+      oracle-oval: 3
+      photon: 2
+      redhat: 3
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:N
+        V3Score: 4.4
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.8
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:104820
+    - https://access.redhat.com/security/cve/CVE-2026-114466
+    - https://bugzilla.redhat.com/2567365
+    - https://bugzilla.redhat.com/2567370
+    - https://bugzilla.redhat.com/2567428
+    - https://bugzilla.redhat.com/2567429
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567365
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567370
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567428
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567429
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105437
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111760
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114466
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114467
+    - https://errata.almalinux.org/9/ALSA-2026-104820.html
+    - https://errata.rockylinux.org/RLSA-2026:104820
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/812
+    - https://linux.oracle.com/cve/CVE-2026-114466.html
+    - https://linux.oracle.com/errata/ELSA-2026-104820.html
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114466
+    - https://www.cve.org/CVERecord?id=CVE-2026-114466
+    PublishedDate: '2026-11-12T14:17:23.203Z'
+    LastModifiedDate: '2026-11-17T17:17:49.26Z'
+  - VulnerabilityID: CVE-2026-114467
+    PkgID: git-man@1:2.53.0-1ubuntu1
+    PkgName: git-man
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git-man@2.53.0-1ubuntu1?arch=all&distro=ubuntu-26.04&epoch=1
+      UID: a19d1931460c0147
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114467
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:bf94057dee4c3f690997180de91c259a447592e620967ff3201ed0c2265896d1
+    Title: 'git: git: Denial of service via commit messages with multiple GPG signatures'
+    Description: Out-of-bounds write possible in Git when git-merge(1) used on tag with more than two GPG signatures
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      alma: 3
+      amazon: 3
+      bitnami: 1
+      oracle-oval: 3
+      photon: 1
+      redhat: 2
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L
+        V3Score: 3.3
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:104820
+    - https://access.redhat.com/security/cve/CVE-2026-114467
+    - https://bugzilla.redhat.com/2567365
+    - https://bugzilla.redhat.com/2567370
+    - https://bugzilla.redhat.com/2567428
+    - https://bugzilla.redhat.com/2567429
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567365
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567370
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567428
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2567429
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105437
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111760
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114466
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114467
+    - https://errata.almalinux.org/9/ALSA-2026-104820.html
+    - https://errata.rockylinux.org/RLSA-2026:104820
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/810
+    - https://linux.oracle.com/cve/CVE-2026-114467.html
+    - https://linux.oracle.com/errata/ELSA-2026-104820.html
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114467
+    - https://www.cve.org/CVERecord?id=CVE-2026-114467
+    PublishedDate: '2026-11-12T14:17:23.36Z'
+    LastModifiedDate: '2026-11-17T17:17:49.37Z'
+  - VulnerabilityID: CVE-2026-114469
+    PkgID: git-man@1:2.53.0-1ubuntu1
+    PkgName: git-man
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/git-man@2.53.0-1ubuntu1?arch=all&distro=ubuntu-26.04&epoch=1
+      UID: a19d1931460c0147
+    InstalledVersion: 1:2.53.0-1ubuntu1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-114469
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5ea6ff39bc76874337abbd4582a0eefb47aa71d020d06ecb06e94b67cdabcd13
+    Title: 'git: git: Denial of Service via binary patch size validation bypass'
+    Description: Out-of-bounds read can crash git-apply(1) when binary patch inflates to very large size
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-125
+    VendorSeverity:
+      amazon: 3
+      bitnami: 2
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
+        V3Score: 4.4
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-114469
+    - https://github.blog/open-source/git/git-security-vulnerabilities-announced-7/
+    - https://gitlab.com/gitlab-org/git/-/work_items/811
+    - https://lore.kernel.org/git/xmqqh5hosgw5.fsf@gitster.g/
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-114469
+    - https://www.cve.org/CVERecord?id=CVE-2026-114469
+    PublishedDate: '2026-11-12T14:17:23.5Z'
+    LastModifiedDate: '2026-11-17T17:17:49.477Z'
   - VulnerabilityID: CVE-2026-105712
     PkgID: gnupg@2.4.8-4ubuntu3.1
     PkgName: gnupg
@@ -10707,6 +11345,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 3
@@ -10715,7 +11354,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.8
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-136270
     - https://bugzilla.redhat.com/2564231
@@ -10725,16 +11363,18 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://linux.oracle.com/cve/CVE-2026-136270.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-136270
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
     - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
     - https://ubuntu.com/security/notices/USN-9730-1
     - https://www.cve.org/CVERecord?id=CVE-2026-136270
     PublishedDate: '2026-12-08T18:22:36.737Z'
-    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-11T18:23:09.797Z'
   - VulnerabilityID: CVE-2026-100290
     PkgID: libc-bin@2.43-2ubuntu2.3
     PkgName: libc-bin
@@ -10930,7 +11570,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:5b2e24b6089afe6e81fb2dc21131a81d7ef862f86ec6bb76f37a42829c0f8b7c
-    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
     Description: |-
       Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
 
@@ -10939,8 +11579,15 @@
     CweIDs:
     - CWE-126
     VendorSeverity:
+      redhat: 2
       ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
     - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
@@ -10995,6 +11642,38 @@
     - https://www.openwall.com/lists/oss-security/2026/11/19/9
     PublishedDate: '2026-11-19T19:17:19.113Z'
     LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-145112
+    PkgID: libc-bin@2.43-2ubuntu2.3
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: b5a90107454ed975
+    InstalledVersion: 2.43-2ubuntu2.3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-145112
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:18b04eebfbbd8b71da23dbea8706bd84a56195e3e4c8fdb2cb953648990c8cb2
+    Title: The regcomp and regexec functions in the GNU C Library version 2.3 onw ...
+    Description: The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=35136
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-145112
+    PublishedDate: '2026-12-08T22:19:36.383Z'
+    LastModifiedDate: '2026-12-11T18:23:59.657Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc-bin@2.43-2ubuntu2.3
     PkgName: libc-bin
@@ -11510,6 +12189,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -11519,7 +12199,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-84243
     - https://bugzilla.redhat.com/2564231
@@ -11529,9 +12208,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-alpha/20261012112453.47383-1-avinal.xlvii@gmail.com
+    - https://linux.oracle.com/cve/CVE-2026-84243.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84243
     - https://sourceware.org/bugzilla/show_bug.cgi?id=17142
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0025
@@ -11809,6 +12490,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 3
@@ -11817,7 +12499,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.8
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-136270
     - https://bugzilla.redhat.com/2564231
@@ -11827,16 +12508,18 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://linux.oracle.com/cve/CVE-2026-136270.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-136270
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
     - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
     - https://ubuntu.com/security/notices/USN-9730-1
     - https://www.cve.org/CVERecord?id=CVE-2026-136270
     PublishedDate: '2026-12-08T18:22:36.737Z'
-    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-11T18:23:09.797Z'
   - VulnerabilityID: CVE-2026-100290
     PkgID: libc-gconv-modules-extra@2.43-2ubuntu2.3
     PkgName: libc-gconv-modules-extra
@@ -12032,7 +12715,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:62b827ba8e5bc787b47ea781adc10dc853a21b61e7b9b222d025e916591d73db
-    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
     Description: |-
       Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
 
@@ -12041,8 +12724,15 @@
     CweIDs:
     - CWE-126
     VendorSeverity:
+      redhat: 2
       ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
     - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
@@ -12097,6 +12787,38 @@
     - https://www.openwall.com/lists/oss-security/2026/11/19/9
     PublishedDate: '2026-11-19T19:17:19.113Z'
     LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-145112
+    PkgID: libc-gconv-modules-extra@2.43-2ubuntu2.3
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: 7b69c26113a31c8
+    InstalledVersion: 2.43-2ubuntu2.3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-145112
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5a892196bf037e9824bb29643a9b2d83116516054590213eda2be7e1672499b4
+    Title: The regcomp and regexec functions in the GNU C Library version 2.3 onw ...
+    Description: The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=35136
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-145112
+    PublishedDate: '2026-12-08T22:19:36.383Z'
+    LastModifiedDate: '2026-12-11T18:23:59.657Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc-gconv-modules-extra@2.43-2ubuntu2.3
     PkgName: libc-gconv-modules-extra
@@ -12612,6 +13334,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -12621,7 +13344,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-84243
     - https://bugzilla.redhat.com/2564231
@@ -12631,9 +13353,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-alpha/20261012112453.47383-1-avinal.xlvii@gmail.com
+    - https://linux.oracle.com/cve/CVE-2026-84243.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84243
     - https://sourceware.org/bugzilla/show_bug.cgi?id=17142
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0025
@@ -12911,6 +13635,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 3
@@ -12919,7 +13644,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.8
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-136270
     - https://bugzilla.redhat.com/2564231
@@ -12929,16 +13653,18 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-announce/14206363-8258-4547-8671-2bba7a6f0067@gotplt.org/T/#u
+    - https://linux.oracle.com/cve/CVE-2026-136270.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-136270
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD
     - https://sourceware.org/git/?p=glibc.git;a=commitdiff;h=360590d3b2339f1418e82806c334a3dffc7313e7
     - https://ubuntu.com/security/notices/USN-9730-1
     - https://www.cve.org/CVERecord?id=CVE-2026-136270
     PublishedDate: '2026-12-08T18:22:36.737Z'
-    LastModifiedDate: '2026-12-08T18:22:36.737Z'
+    LastModifiedDate: '2026-12-11T18:23:09.797Z'
   - VulnerabilityID: CVE-2026-100290
     PkgID: libc6@2.43-2ubuntu2.3
     PkgName: libc6
@@ -13134,7 +13860,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:660bea10dc182078fbe6e966f1a027d3254ee93e6b6072e3e1621d87032ed734
-    Title: Converting crafted input from UCS-4 to IBM1390 or IBM1399 character en ...
+    Title: 'glibc: glibc: Denial of Service via buffer over-read during character conversion'
     Description: |-
       Converting crafted input from UCS-4 to IBM1390 or IBM1399 character encoding, in the GNU C Library version 2.3.3 and later may result in the converter reading past the end of the input buffer, causing the calling application to crash.
 
@@ -13143,8 +13869,15 @@
     CweIDs:
     - CWE-126
     VendorSeverity:
+      redhat: 2
       ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
     References:
+    - https://access.redhat.com/security/cve/CVE-2026-124024
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124024
     - https://sourceware.org/bugzilla/show_bug.cgi?id=34914
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-00231
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0031
@@ -13199,6 +13932,38 @@
     - https://www.openwall.com/lists/oss-security/2026/11/19/9
     PublishedDate: '2026-11-19T19:17:19.113Z'
     LastModifiedDate: '2026-11-23T16:22:17.953Z'
+  - VulnerabilityID: CVE-2026-145112
+    PkgID: libc6@2.43-2ubuntu2.3
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: 521129d431961416
+    InstalledVersion: 2.43-2ubuntu2.3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-145112
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:144130c8896947906fa21b0d4e17ae66fd6d16df740b434de461db37831ca1f3
+    Title: The regcomp and regexec functions in the GNU C Library version 2.3 onw ...
+    Description: The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched.  This is similar in impact to CVE-2026-100290 but in a different internal function.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=35136
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD
+    - https://www.cve.org/CVERecord?id=CVE-2026-145112
+    PublishedDate: '2026-12-08T22:19:36.383Z'
+    LastModifiedDate: '2026-12-11T18:23:59.657Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc6@2.43-2ubuntu2.3
     PkgName: libc6
@@ -13714,6 +14479,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -13723,7 +14489,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7
     References:
-    - https://access.redhat.com/errata/RHSA-2026:110775
     - https://access.redhat.com/errata/RHSA-2026:110819
     - https://access.redhat.com/security/cve/CVE-2026-84243
     - https://bugzilla.redhat.com/2564231
@@ -13733,9 +14498,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-136270
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-84243
-    - https://errata.almalinux.org/10/ALSA-2026-110775.html
+    - https://errata.almalinux.org/9/ALSA-2026-110819.html
     - https://errata.rockylinux.org/RLSA-2026:110819
     - https://inbox.sourceware.org/libc-alpha/20261012112453.47383-1-avinal.xlvii@gmail.com
+    - https://linux.oracle.com/cve/CVE-2026-84243.html
+    - https://linux.oracle.com/errata/ELSA-2026-110775.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84243
     - https://sourceware.org/bugzilla/show_bug.cgi?id=17142
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0025
@@ -14048,6 +14815,288 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-92392
     PublishedDate: '2026-10-14T08:17:05.997Z'
     LastModifiedDate: '2026-10-18T23:16:57.163Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0223b3655c9daaa6c111f8d2f29b8d4138527ccbb9f0d708f6a60e588e53d512
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:c53b5e74d6ea7e0d04804f177064715eba256de591bf5860f2b80481ee36dc7b
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111482
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111482
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:8806ba441b2afeb418ce6016c3b7a0333c0857af7c0bf603918d9bd1adf937f0
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111482.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111482
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:50291403c2c3765d3302244b847d22ec3eed5873d5c541eb28e27110089d6c75
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:05501e4139cfee94f8c285a21071f3c611eea7b0a0b2c90e0753813b657a27b9
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0d8c1092c78c09e28ba7be37d9680f1ef7f3a90107f65a75245f61cbdc3edc27
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:63ded1e47e98137422faf8a75bfdb4c534b75958496a4c32dfa7c6f7f24c9faf
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:961e3c09e541f5d8c7a21e20ce5dba80eeb01ea529108fe80951b208d9e9ae47
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:24ccaf128b6f36f216b9044bc2c0fb825595ed743b326996fc3057a7fab511ee
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:188fbfe6711f3ed95a2a017a180cb76d7c225441092bcd3645032bef2bfbebc0
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
+    PkgName: libcurl3t64-gnutls
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl3t64-gnutls@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: 15ba24fe97b32625
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:7bd0b54f9b4f1ad693c2752c5a4177fe87bf26cd3eab0ea822cb0160a22b44f5
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
   - VulnerabilityID: CVE-2026-13608
     PkgID: libcurl3t64-gnutls@8.18.0-1ubuntu2.4
     PkgName: libcurl3t64-gnutls
@@ -15467,6 +16516,288 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-92392
     PublishedDate: '2026-10-14T08:17:05.997Z'
     LastModifiedDate: '2026-10-18T23:16:57.163Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:565e7dff912a156eecf98f54205909243de7039079d512cf8dce40ce616d0aa2
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0499e48776101bc225e7d3f9a44b775119fc9d0d6812d2f401f8418909239cd9
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111482
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111482
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:358dc470e4d7323a5edae1fe2d4425e5770d2aa8909f60435f04a8ace903f217
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111482.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111482
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d3222bee322893a1885542dd3115fe72fd44a928b22b4c376b7b8fed30245f0e
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:88827d575b44ae1aa568b2a1bc0c9ce74c79f9c8280b2059c1edab8eb965e7be
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:553a57c09170c13cd885d6ae31f0c0cbd23c6bb41b5ed6eb4c6225969a7be7b6
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:5157f59c1832bc7aeac31046dc53e4377b7fed1b144bb61452a1051bdb1fc087
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:265415c55684a2b812d8a43a80675b95bb9582e76a741a5c3065de14c88f0a36
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:e905b17f8bf625cc0c69fda3565917d0552872b3d74e47aaaa6475108d283968
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:66fd73bf3d0c4603bfb5d5b2420d3f640ac7b8a9c7c190b6096840d850d1af98
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: libcurl4t64@8.18.0-1ubuntu2.4
+    PkgName: libcurl4t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libcurl4t64@8.18.0-1ubuntu2.4?arch=amd64&distro=ubuntu-26.04
+      UID: d09b2a0b58e43c5d
+    InstalledVersion: 8.18.0-1ubuntu2.4
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:12acb8b17d8b7d90c85d0c906dd14312eb6b6c02881cc1eea333b37d9de7771f
+    Title: Title Not Available
+    Description: '[Unknown description]'
+    Severity: MEDIUM
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
   - VulnerabilityID: CVE-2026-13608
     PkgID: libcurl4t64@8.18.0-1ubuntu2.4
     PkgName: libcurl4t64
@@ -19433,7 +20764,8 @@
       PURL: pkg:deb/ubuntu/libgcc-s1@16-20260322-1ubuntu1?arch=amd64&distro=ubuntu-26.04
       UID: a309c8f2deb36c48
     InstalledVersion: 16-20260322-1ubuntu1
-    Status: affected
+    FixedVersion: 16-20260322-1ubuntu1.1
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -19527,6 +20859,7 @@
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://ubuntu.com/security/notices/USN-9787-1
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
     LastModifiedDate: '2026-12-11T12:19:54.56Z'
@@ -20171,7 +21504,7 @@
     - https://ubuntu.com/security/notices/USN-9415-1
     - https://www.cve.org/CVERecord?id=CVE-2026-129975
     PublishedDate: '2026-11-23T16:17:26.243Z'
-    LastModifiedDate: '2026-12-09T15:56:10.537Z'
+    LastModifiedDate: '2026-12-11T23:17:49.61Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: libgssapi-krb5-2@1.22.1-2ubuntu4.1
     PkgName: libgssapi-krb5-2
@@ -30683,6 +32016,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -30824,7 +32159,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: libnss-systemd@259.5-0ubuntu3.4
     PkgName: libnss-systemd
@@ -31040,6 +32375,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -31181,7 +32518,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: libpam-systemd@259.5-0ubuntu3.4
     PkgName: libpam-systemd
@@ -31841,6 +33178,55 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-89162
     PublishedDate: '2026-09-11T05:16:38.697Z'
     LastModifiedDate: '2026-09-16T18:56:28.643Z'
+  - VulnerabilityID: CVE-2025-15649
+    PkgID: libperl5.40@5.40.1-7ubuntu0.1
+    PkgName: libperl5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 3061c6a39bd71e84
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-15649
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ddc8552c78d97681a7ed40eaa288326c46cda6391d9e3cbfd55ca7f6e96a6a8f
+    Title: 'perl-IO-Compress: perl-IO-Compress: Denial of Service via malformed DOS date in zip header'
+    Description: |-
+      IO::Uncompress::Unzip versions before 2.215 for Perl propagate uncaught exception when parsing zip header with malformed DOS date.
+
+      _dosToUnixTime() decodes the local-file-header last-modification date field and calls Time::Local::timelocal() without an eval guard. A header whose date field decodes to an out-of-range month, day, or hour causes timelocal() to die.
+
+      The exception propagates out of IO::Uncompress::Unzip->new($file) where callers expect undef plus $UnzipError.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-248
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/1
+    - https://access.redhat.com/security/cve/CVE-2025-15649
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/pmqs/IO-Compress/commit/fd28c1d2374eee9811f6d0c5bddc0957abdf1da8.patch
+    - https://github.com/pmqs/IO-Compress/issues/65
+    - https://lists.security.metacpan.org/cve-announce/msg/40434380/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.215/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-15649
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://www.cve.org/CVERecord?id=CVE-2025-15649
+    PublishedDate: '2026-05-27T04:16:23.873Z'
+    LastModifiedDate: '2026-11-10T13:17:31.41Z'
   - VulnerabilityID: CVE-2026-12087
     PkgID: libperl5.40@5.40.1-7ubuntu0.1
     PkgName: libperl5.40
@@ -31968,6 +33354,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-13221
     PublishedDate: '2026-07-13T17:16:48.923Z'
     LastModifiedDate: '2026-12-10T18:39:38.87Z'
+  - VulnerabilityID: CVE-2026-148636
+    PkgID: libperl5.40@5.40.1-7ubuntu0.1
+    PkgName: libperl5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 3061c6a39bd71e84
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148636
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:528f64afaf18ac6e7b4b9459aa81328bb04fd8ee17436bb58ddc63fdfba2d767
+    Title: CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ...
+    Description: |-
+      CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+      CPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.
+
+      Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+      An attacker who can supply a YAML document can exhaust CPU with a single long line.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1333
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/09/15
+    - https://lists.security.metacpan.org/cve-announce/msg/45730513/
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm
+    - https://www.cve.org/CVERecord?id=CVE-2026-148636
+    PublishedDate: '2026-12-09T20:24:26.977Z'
+    LastModifiedDate: '2026-12-09T21:41:43.33Z'
   - VulnerabilityID: CVE-2026-15534
     PkgID: libperl5.40@5.40.1-7ubuntu0.1
     PkgName: libperl5.40
@@ -32077,6 +33503,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-19487
     PublishedDate: '2026-08-13T16:17:59.44Z'
     LastModifiedDate: '2026-11-10T13:18:30.413Z'
+  - VulnerabilityID: CVE-2026-40558
+    PkgID: libperl5.40@5.40.1-7ubuntu0.1
+    PkgName: libperl5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libperl5.40@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 3061c6a39bd71e84
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40558
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:2ae3f5b89dbeafbbb35c80d1e8b24a542ed6247d8d81bec0fd717c6495347101
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data channe ...
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-918
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12%20%28v3.17%29
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-40558
+    - https://www.cve.org/CVERecord?id=CVE-2026-40558
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-12-04T20:19:40.473Z'
   - VulnerabilityID: CVE-2026-48959
     PkgID: libperl5.40@5.40.1-7ubuntu0.1
     PkgName: libperl5.40
@@ -35882,7 +37348,7 @@
     - https://github.com/openssl/openssl/commit/a383dafdd754eb5b22bf45e37e1bff9d07277a58
     - https://github.com/openssl/openssl/commit/d951e02ede8f6a6ff8150546db44b34f0518192c
     - https://linux.oracle.com/cve/CVE-2026-84782.html
-    - https://linux.oracle.com/errata/ELSA-2026-85968.html
+    - https://linux.oracle.com/errata/ELSA-2026-96220.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84782
     - https://openssl-library.org/news/secadv/20260929.txt
     - https://openssl-library.org/news/vulnerabilities/#CVE-2026-84782
@@ -35966,6 +37432,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -36027,6 +37494,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -36082,6 +37551,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -36143,6 +37613,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -36216,6 +37688,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -36277,6 +37750,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -36489,6 +37964,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -36550,6 +38026,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -36617,6 +38095,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -36678,6 +38157,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -36747,6 +38228,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -36807,6 +38289,8 @@
     - https://github.com/openssl/openssl/commit/9a812981b927c5714b7c2e5d138618105cea2152
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-35190.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -36872,6 +38356,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -36932,6 +38417,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -36994,6 +38481,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -37055,6 +38543,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -37114,6 +38604,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -37174,6 +38665,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -37235,6 +38728,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -37295,6 +38789,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -37361,6 +38857,7 @@
     VendorSeverity:
       alma: 3
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -37422,6 +38919,8 @@
     - https://github.com/openssl/openssl/pull/33729
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95690.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
     PublishedDate: '2026-11-18T12:17:24.037Z'
@@ -37479,6 +38978,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -37539,6 +39039,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -37610,6 +39112,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -37670,6 +39173,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -39224,7 +40729,8 @@
       PURL: pkg:deb/ubuntu/libstdc%2B%2B6@16-20260322-1ubuntu1?arch=amd64&distro=ubuntu-26.04
       UID: 449db69718eaa534
     InstalledVersion: 16-20260322-1ubuntu1
-    Status: affected
+    FixedVersion: 16-20260322-1ubuntu1.1
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -39318,6 +40824,7 @@
     - https://linux.oracle.com/cve/CVE-2026-102010.html
     - https://linux.oracle.com/errata/ELSA-2026-98580.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-102010
+    - https://ubuntu.com/security/notices/USN-9787-1
     - https://www.cve.org/CVERecord?id=CVE-2026-102010
     PublishedDate: '2026-09-28T19:16:48.83Z'
     LastModifiedDate: '2026-12-11T12:19:54.56Z'
@@ -39790,6 +41297,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -39931,7 +41440,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: libsystemd-shared@259.5-0ubuntu3.4
     PkgName: libsystemd-shared
@@ -40030,6 +41539,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -40171,7 +41682,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: libsystemd0@259.5-0ubuntu3.4
     PkgName: libsystemd0
@@ -40252,6 +41763,116 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-104357
     PublishedDate: '2026-11-19T05:18:24.36Z'
     LastModifiedDate: '2026-12-01T20:17:44.283Z'
+  - VulnerabilityID: CVE-2026-141999
+    PkgID: libtirpc-common@1.3.7-0.1
+    PkgName: libtirpc-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc-common@1.3.7-0.1?arch=all&distro=ubuntu-26.04
+      UID: af0591f2236f1db7
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-141999
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:69899ac087f2c120ce52dab6f7bef85144563fe5deaff580cfec86b2935fad60
+    Title: 'libtirpc: libtirpc: RPCSEC_GSS authorization callback can be skipped after first use on a connection'
+    Description: A flaw was found in libtirpc. When a server application uses the optional RPCSEC_GSS callback interface to authorize clients, the authorization callback is only invoked for the first request on a connection. A client with valid GSS credentials that has been rejected by the callback, or that first sends a request to a program without a registered callback, can cause subsequent requests to protected programs to be processed without the callback being consulted, bypassing the application's authorization decision.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
+        V3Score: 8.1
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-141999
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2588536
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-141999
+    - https://www.cve.org/CVERecord?id=CVE-2026-141999
+  - VulnerabilityID: CVE-2026-85231
+    PkgID: libtirpc-common@1.3.7-0.1
+    PkgName: libtirpc-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc-common@1.3.7-0.1?arch=all&distro=ubuntu-26.04
+      UID: af0591f2236f1db7
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-85231
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ed85ec73dfb50b3cc0a186510bc4bf0ae8a565684cc0a8c06303c7e4829f5254
+    Title: 'libtirpc: libtirpc: Denial of service via unbounded memory allocation during RPCSEC_GSS decoding'
+    Description: A flaw was found in libtirpc. An authenticated remote attacker could exploit this vulnerability by sending oversized wrapped data requests to an RPC (Remote Procedure Call) service configured with RPCSEC_GSS (Remote Procedure Call Security-Generic Security Service) integrity or privacy. This can lead to unbounded memory allocation, resulting in a Denial of Service (DoS) by exhausting system resources and causing the service to become unstable or terminate.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-85231
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478512
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-85231
+    - https://www.cve.org/CVERecord?id=CVE-2026-85231
+    PublishedDate: '2026-10-16T19:17:44.18Z'
+    LastModifiedDate: '2026-11-24T22:18:56.673Z'
+  - VulnerabilityID: CVE-2026-85977
+    PkgID: libtirpc-common@1.3.7-0.1
+    PkgName: libtirpc-common
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc-common@1.3.7-0.1?arch=all&distro=ubuntu-26.04
+      UID: af0591f2236f1db7
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-85977
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:47ec2718c5d9baf03631c96b6d481dfbca4e79d0997144c5097f1db1a99f7ea4
+    Title: 'libtirpc: libtirpc: Denial of Service via unbounded memory allocation during portmapper response decoding'
+    Description: A flaw was found in libtirpc. A remote attacker can exploit this vulnerability by sending specially crafted PMAPPROC_DUMP replies to a client application that uses the pmap_getmaps() function against an attacker-controlled host. This unbounded decoding can lead to excessive memory and CPU allocation, causing the client process to experience a Denial of Service (DoS) due to resource exhaustion.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1050
+    VendorSeverity:
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:80360
+    - https://access.redhat.com/security/cve/CVE-2026-85977
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478979
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-85977
+    - https://www.cve.org/CVERecord?id=CVE-2026-85977
+    PublishedDate: '2026-10-16T19:17:44.43Z'
+    LastModifiedDate: '2026-11-24T22:18:57.547Z'
   - VulnerabilityID: CVE-2026-104357
     PkgID: libtirpc3t64@1.3.7-0.1
     PkgName: libtirpc3t64
@@ -40290,6 +41911,116 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-104357
     PublishedDate: '2026-11-19T05:18:24.36Z'
     LastModifiedDate: '2026-12-01T20:17:44.283Z'
+  - VulnerabilityID: CVE-2026-141999
+    PkgID: libtirpc3t64@1.3.7-0.1
+    PkgName: libtirpc3t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc3t64@1.3.7-0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 231b509202ad84c2
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-141999
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:418ac086c04d9a5cfeed078351f1c304f57ae1f427220893984757249eb156e4
+    Title: 'libtirpc: libtirpc: RPCSEC_GSS authorization callback can be skipped after first use on a connection'
+    Description: A flaw was found in libtirpc. When a server application uses the optional RPCSEC_GSS callback interface to authorize clients, the authorization callback is only invoked for the first request on a connection. A client with valid GSS credentials that has been rejected by the callback, or that first sends a request to a program without a registered callback, can cause subsequent requests to protected programs to be processed without the callback being consulted, bypassing the application's authorization decision.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
+        V3Score: 8.1
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-141999
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2588536
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-141999
+    - https://www.cve.org/CVERecord?id=CVE-2026-141999
+  - VulnerabilityID: CVE-2026-85231
+    PkgID: libtirpc3t64@1.3.7-0.1
+    PkgName: libtirpc3t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc3t64@1.3.7-0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 231b509202ad84c2
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-85231
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:24331974e6148961514c88dab0cfd00cec9d6d1c6c412e003918b9cb27cf08af
+    Title: 'libtirpc: libtirpc: Denial of service via unbounded memory allocation during RPCSEC_GSS decoding'
+    Description: A flaw was found in libtirpc. An authenticated remote attacker could exploit this vulnerability by sending oversized wrapped data requests to an RPC (Remote Procedure Call) service configured with RPCSEC_GSS (Remote Procedure Call Security-Generic Security Service) integrity or privacy. This can lead to unbounded memory allocation, resulting in a Denial of Service (DoS) by exhausting system resources and causing the service to become unstable or terminate.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-85231
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478512
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-85231
+    - https://www.cve.org/CVERecord?id=CVE-2026-85231
+    PublishedDate: '2026-10-16T19:17:44.18Z'
+    LastModifiedDate: '2026-11-24T22:18:56.673Z'
+  - VulnerabilityID: CVE-2026-85977
+    PkgID: libtirpc3t64@1.3.7-0.1
+    PkgName: libtirpc3t64
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libtirpc3t64@1.3.7-0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 231b509202ad84c2
+    InstalledVersion: 1.3.7-0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-85977
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:fe26d4a144de3b664e1119710b5b632f751634639c0f7fa011885d3f0d3336cd
+    Title: 'libtirpc: libtirpc: Denial of Service via unbounded memory allocation during portmapper response decoding'
+    Description: A flaw was found in libtirpc. A remote attacker can exploit this vulnerability by sending specially crafted PMAPPROC_DUMP replies to a client application that uses the pmap_getmaps() function against an attacker-controlled host. This unbounded decoding can lead to excessive memory and CPU allocation, causing the client process to experience a Denial of Service (DoS) due to resource exhaustion.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1050
+    VendorSeverity:
+      photon: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:80360
+    - https://access.redhat.com/security/cve/CVE-2026-85977
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2478979
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-85977
+    - https://www.cve.org/CVERecord?id=CVE-2026-85977
+    PublishedDate: '2026-10-16T19:17:44.43Z'
+    LastModifiedDate: '2026-11-24T22:18:57.547Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: libudev1@259.5-0ubuntu3.4
     PkgName: libudev1
@@ -40346,6 +42077,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -40487,7 +42220,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: libudev1@259.5-0ubuntu3.4
     PkgName: libudev1
@@ -41971,7 +43704,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-109348.html
     - https://errata.rockylinux.org/RLSA-2026:109348
     - https://linux.oracle.com/cve/CVE-2026-124851.html
-    - https://linux.oracle.com/errata/ELSA-2026-110562.html
+    - https://linux.oracle.com/errata/ELSA-2026-113219.html
     - https://lists.debian.org/debian-lts-announce/2026/11/msg00073.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124851
     - https://ubuntu.com/security/notices/USN-9627-1
@@ -44193,7 +45926,7 @@
     - https://github.com/openssl/openssl/commit/a383dafdd754eb5b22bf45e37e1bff9d07277a58
     - https://github.com/openssl/openssl/commit/d951e02ede8f6a6ff8150546db44b34f0518192c
     - https://linux.oracle.com/cve/CVE-2026-84782.html
-    - https://linux.oracle.com/errata/ELSA-2026-85968.html
+    - https://linux.oracle.com/errata/ELSA-2026-96220.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84782
     - https://openssl-library.org/news/secadv/20260929.txt
     - https://openssl-library.org/news/vulnerabilities/#CVE-2026-84782
@@ -44277,6 +46010,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -44338,6 +46072,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -44393,6 +46129,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -44454,6 +46191,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -44527,6 +46266,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -44588,6 +46328,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -44800,6 +46542,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -44861,6 +46604,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -44928,6 +46673,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -44989,6 +46735,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -45058,6 +46806,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -45118,6 +46867,8 @@
     - https://github.com/openssl/openssl/commit/9a812981b927c5714b7c2e5d138618105cea2152
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-35190.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -45183,6 +46934,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -45243,6 +46995,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -45305,6 +47059,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -45366,6 +47121,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -45425,6 +47182,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -45485,6 +47243,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -45546,6 +47306,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -45606,6 +47367,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -45672,6 +47435,7 @@
     VendorSeverity:
       alma: 3
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -45733,6 +47497,8 @@
     - https://github.com/openssl/openssl/pull/33729
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95690.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
     PublishedDate: '2026-11-18T12:17:24.037Z'
@@ -45790,6 +47556,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -45850,6 +47617,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -45921,6 +47690,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -45981,6 +47751,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -47631,7 +49403,7 @@
     - https://github.com/openssl/openssl/commit/a383dafdd754eb5b22bf45e37e1bff9d07277a58
     - https://github.com/openssl/openssl/commit/d951e02ede8f6a6ff8150546db44b34f0518192c
     - https://linux.oracle.com/cve/CVE-2026-84782.html
-    - https://linux.oracle.com/errata/ELSA-2026-85968.html
+    - https://linux.oracle.com/errata/ELSA-2026-96220.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84782
     - https://openssl-library.org/news/secadv/20260929.txt
     - https://openssl-library.org/news/vulnerabilities/#CVE-2026-84782
@@ -47715,6 +49487,7 @@
       amazon: 2
       azure: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 1
       rocky: 3
@@ -47776,6 +49549,8 @@
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107493.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -47831,6 +49606,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
@@ -47892,6 +49668,8 @@
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107494.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -47965,6 +49743,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 2
       rocky: 3
@@ -48026,6 +49805,8 @@
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-107496.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -48238,6 +50019,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -48299,6 +50081,8 @@
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-121482.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -48366,6 +50150,7 @@
     VendorSeverity:
       alma: 3
       julia: 3
+      oracle-oval: 3
       photon: 3
       redhat: 3
       rocky: 3
@@ -48427,6 +50212,8 @@
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-124709.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -48496,6 +50283,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -48556,6 +50344,8 @@
     - https://github.com/openssl/openssl/commit/9a812981b927c5714b7c2e5d138618105cea2152
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-35190.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -48621,6 +50411,7 @@
       alma: 3
       amazon: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -48681,6 +50472,8 @@
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84785.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -48743,6 +50536,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -48804,6 +50598,8 @@
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-84786.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -48863,6 +50659,7 @@
       amazon: 2
       azure: 2
       julia: 2
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -48923,6 +50720,8 @@
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88822.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -48984,6 +50783,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 1
       rocky: 3
       ubuntu: 2
@@ -49044,6 +50844,8 @@
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-88823.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49110,6 +50912,7 @@
     VendorSeverity:
       alma: 3
       julia: 2
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -49171,6 +50974,8 @@
     - https://github.com/openssl/openssl/pull/33729
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95690.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
     PublishedDate: '2026-11-18T12:17:24.037Z'
@@ -49228,6 +51033,7 @@
       alma: 3
       amazon: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -49288,6 +51094,8 @@
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95691.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49359,6 +51167,7 @@
       amazon: 2
       azure: 2
       julia: 3
+      oracle-oval: 3
       redhat: 2
       rocky: 3
       ubuntu: 2
@@ -49419,6 +51228,8 @@
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
+    - https://linux.oracle.com/cve/CVE-2026-95692.html
+    - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -51066,6 +52877,60 @@
     - https://www.cve.org/CVERecord?id=CVE-2024-56433
     PublishedDate: '2024-12-26T09:15:07.267Z'
     LastModifiedDate: '2026-10-15T01:19:16.297Z'
+  - VulnerabilityID: CVE-2026-115207
+    PkgID: patch@2.8-2build1
+    PkgName: patch
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/patch@2.8-2build1?arch=amd64&distro=ubuntu-26.04
+      UID: 9486141e347bb260
+    InstalledVersion: 2.8-2build1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-115207
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d7df3bd1862ea343944165549b3b7406a7b636526aa97348f4ee3d56bd761a28
+    Title: 'patch: Filename validation bypass in reversal fallback allows file creation outside the working directory'
+    Description: A flaw was found in GNU patch. An attacker can achieve arbitrary file creation outside the intended working directory by enticing a user or automated workflow to apply a specially crafted patch file. Due to missing validation during automatic patch reversal, absolute file paths in patch headers are accepted rather than rejected. Consequently, the utility can create files in arbitrary locations with the permissions of the executing user.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-22
+    VendorSeverity:
+      alma: 2
+      oracle-oval: 2
+      redhat: 2
+      rocky: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N
+        V3Score: 5.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/10/26/14
+    - https://access.redhat.com/errata/RHSA-2026:102252
+    - https://access.redhat.com/errata/RHSA-2026:102274
+    - https://access.redhat.com/errata/RHSA-2026:113807
+    - https://access.redhat.com/errata/RHSA-2026:96215
+    - https://access.redhat.com/errata/RHSA-2026:99161
+    - https://access.redhat.com/security/cve/CVE-2026-115207
+    - https://bugzilla.redhat.com/2558775
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2558775
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115207
+    - https://errata.almalinux.org/8/ALSA-2026-96215.html
+    - https://errata.rockylinux.org/RLSA-2026:96215
+    - https://linux.oracle.com/cve/CVE-2026-115207.html
+    - https://linux.oracle.com/errata/ELSA-2026-96215.html
+    - https://lists.debian.org/debian-lts-announce/2026/11/msg00072.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-115207
+    - https://www.cve.org/CVERecord?id=CVE-2026-115207
+    PublishedDate: '2026-10-22T11:17:50.537Z'
+    LastModifiedDate: '2026-12-12T06:18:51.81Z'
   - VulnerabilityID: CVE-2021-45261
     PkgID: patch@2.8-2build1
     PkgName: patch
@@ -51230,6 +53095,55 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-56289
     PublishedDate: '2026-07-09T11:16:40.84Z'
     LastModifiedDate: '2026-10-25T17:10:00.197Z'
+  - VulnerabilityID: CVE-2025-15649
+    PkgID: perl@5.40.1-7ubuntu0.1
+    PkgName: perl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: edd7ef38c67fc24a
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-15649
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:698c07543b92712bfaf8d29d18706029418f7ac009612c845be23aec40b204cd
+    Title: 'perl-IO-Compress: perl-IO-Compress: Denial of Service via malformed DOS date in zip header'
+    Description: |-
+      IO::Uncompress::Unzip versions before 2.215 for Perl propagate uncaught exception when parsing zip header with malformed DOS date.
+
+      _dosToUnixTime() decodes the local-file-header last-modification date field and calls Time::Local::timelocal() without an eval guard. A header whose date field decodes to an out-of-range month, day, or hour causes timelocal() to die.
+
+      The exception propagates out of IO::Uncompress::Unzip->new($file) where callers expect undef plus $UnzipError.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-248
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/1
+    - https://access.redhat.com/security/cve/CVE-2025-15649
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/pmqs/IO-Compress/commit/fd28c1d2374eee9811f6d0c5bddc0957abdf1da8.patch
+    - https://github.com/pmqs/IO-Compress/issues/65
+    - https://lists.security.metacpan.org/cve-announce/msg/40434380/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.215/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-15649
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://www.cve.org/CVERecord?id=CVE-2025-15649
+    PublishedDate: '2026-05-27T04:16:23.873Z'
+    LastModifiedDate: '2026-11-10T13:17:31.41Z'
   - VulnerabilityID: CVE-2026-12087
     PkgID: perl@5.40.1-7ubuntu0.1
     PkgName: perl
@@ -51357,6 +53271,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-13221
     PublishedDate: '2026-07-13T17:16:48.923Z'
     LastModifiedDate: '2026-12-10T18:39:38.87Z'
+  - VulnerabilityID: CVE-2026-148636
+    PkgID: perl@5.40.1-7ubuntu0.1
+    PkgName: perl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: edd7ef38c67fc24a
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148636
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:87d04081c57f91f0bd1161658909bf549326f333d8d8ef6339fac8002101c25a
+    Title: CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ...
+    Description: |-
+      CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+      CPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.
+
+      Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+      An attacker who can supply a YAML document can exhaust CPU with a single long line.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1333
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/09/15
+    - https://lists.security.metacpan.org/cve-announce/msg/45730513/
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm
+    - https://www.cve.org/CVERecord?id=CVE-2026-148636
+    PublishedDate: '2026-12-09T20:24:26.977Z'
+    LastModifiedDate: '2026-12-09T21:41:43.33Z'
   - VulnerabilityID: CVE-2026-15534
     PkgID: perl@5.40.1-7ubuntu0.1
     PkgName: perl
@@ -51466,6 +53420,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-19487
     PublishedDate: '2026-08-13T16:17:59.44Z'
     LastModifiedDate: '2026-11-10T13:18:30.413Z'
+  - VulnerabilityID: CVE-2026-40558
+    PkgID: perl@5.40.1-7ubuntu0.1
+    PkgName: perl
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: edd7ef38c67fc24a
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40558
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d1cf7477aed1eba7297014984d1e577eed6ea3b3938e3c4ccbf18691f702ff51
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data channe ...
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-918
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12%20%28v3.17%29
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-40558
+    - https://www.cve.org/CVERecord?id=CVE-2026-40558
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-12-04T20:19:40.473Z'
   - VulnerabilityID: CVE-2026-48959
     PkgID: perl@5.40.1-7ubuntu0.1
     PkgName: perl
@@ -51919,6 +53913,55 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-9538
     PublishedDate: '2026-05-26T02:16:41.15Z'
     LastModifiedDate: '2026-07-23T11:10:00.12Z'
+  - VulnerabilityID: CVE-2025-15649
+    PkgID: perl-base@5.40.1-7ubuntu0.1
+    PkgName: perl-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 6e7b67bf7e6fed3f
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-15649
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:b7bea8464dcdf201bbb017765fea7df9fdea42dd5c1e3ad1d4052399df166f47
+    Title: 'perl-IO-Compress: perl-IO-Compress: Denial of Service via malformed DOS date in zip header'
+    Description: |-
+      IO::Uncompress::Unzip versions before 2.215 for Perl propagate uncaught exception when parsing zip header with malformed DOS date.
+
+      _dosToUnixTime() decodes the local-file-header last-modification date field and calls Time::Local::timelocal() without an eval guard. A header whose date field decodes to an out-of-range month, day, or hour causes timelocal() to die.
+
+      The exception propagates out of IO::Uncompress::Unzip->new($file) where callers expect undef plus $UnzipError.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-248
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/1
+    - https://access.redhat.com/security/cve/CVE-2025-15649
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/pmqs/IO-Compress/commit/fd28c1d2374eee9811f6d0c5bddc0957abdf1da8.patch
+    - https://github.com/pmqs/IO-Compress/issues/65
+    - https://lists.security.metacpan.org/cve-announce/msg/40434380/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.215/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-15649
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://www.cve.org/CVERecord?id=CVE-2025-15649
+    PublishedDate: '2026-05-27T04:16:23.873Z'
+    LastModifiedDate: '2026-11-10T13:17:31.41Z'
   - VulnerabilityID: CVE-2026-12087
     PkgID: perl-base@5.40.1-7ubuntu0.1
     PkgName: perl-base
@@ -52046,6 +54089,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-13221
     PublishedDate: '2026-07-13T17:16:48.923Z'
     LastModifiedDate: '2026-12-10T18:39:38.87Z'
+  - VulnerabilityID: CVE-2026-148636
+    PkgID: perl-base@5.40.1-7ubuntu0.1
+    PkgName: perl-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 6e7b67bf7e6fed3f
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148636
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0199b6364aa93faaf343be76899183fd8b52bb827cf5506ed3520a3927bf38c4
+    Title: CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ...
+    Description: |-
+      CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+      CPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.
+
+      Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+      An attacker who can supply a YAML document can exhaust CPU with a single long line.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1333
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/09/15
+    - https://lists.security.metacpan.org/cve-announce/msg/45730513/
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm
+    - https://www.cve.org/CVERecord?id=CVE-2026-148636
+    PublishedDate: '2026-12-09T20:24:26.977Z'
+    LastModifiedDate: '2026-12-09T21:41:43.33Z'
   - VulnerabilityID: CVE-2026-15534
     PkgID: perl-base@5.40.1-7ubuntu0.1
     PkgName: perl-base
@@ -52155,6 +54238,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-19487
     PublishedDate: '2026-08-13T16:17:59.44Z'
     LastModifiedDate: '2026-11-10T13:18:30.413Z'
+  - VulnerabilityID: CVE-2026-40558
+    PkgID: perl-base@5.40.1-7ubuntu0.1
+    PkgName: perl-base
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-base@5.40.1-7ubuntu0.1?arch=amd64&distro=ubuntu-26.04
+      UID: 6e7b67bf7e6fed3f
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40558
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:13ae1e133f1465ab1cd55d5fcf070ac4e66e1e51a7522d4cd38f2bc7123ec2bb
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data channe ...
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-918
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12%20%28v3.17%29
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-40558
+    - https://www.cve.org/CVERecord?id=CVE-2026-40558
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-12-04T20:19:40.473Z'
   - VulnerabilityID: CVE-2026-48959
     PkgID: perl-base@5.40.1-7ubuntu0.1
     PkgName: perl-base
@@ -52608,6 +54731,55 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-9538
     PublishedDate: '2026-05-26T02:16:41.15Z'
     LastModifiedDate: '2026-07-23T11:10:00.12Z'
+  - VulnerabilityID: CVE-2025-15649
+    PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
+    PkgName: perl-modules-5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.1?arch=all&distro=ubuntu-26.04
+      UID: 6014102a494efa49
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-15649
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:26a5bf960e26c8b95f8be483dd9708f754c34b850e9b01eaf76accd0af57bc7c
+    Title: 'perl-IO-Compress: perl-IO-Compress: Denial of Service via malformed DOS date in zip header'
+    Description: |-
+      IO::Uncompress::Unzip versions before 2.215 for Perl propagate uncaught exception when parsing zip header with malformed DOS date.
+
+      _dosToUnixTime() decodes the local-file-header last-modification date field and calls Time::Local::timelocal() without an eval guard. A header whose date field decodes to an out-of-range month, day, or hour causes timelocal() to die.
+
+      The exception propagates out of IO::Uncompress::Unzip->new($file) where callers expect undef plus $UnzipError.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-248
+    VendorSeverity:
+      azure: 2
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/05/27/1
+    - https://access.redhat.com/security/cve/CVE-2025-15649
+    - https://cert-portal.siemens.com/productcert/html/ssa-457936.html
+    - https://github.com/pmqs/IO-Compress/commit/fd28c1d2374eee9811f6d0c5bddc0957abdf1da8.patch
+    - https://github.com/pmqs/IO-Compress/issues/65
+    - https://lists.security.metacpan.org/cve-announce/msg/40434380/
+    - https://metacpan.org/release/PMQS/IO-Compress-2.215/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2025-15649
+    - https://ubuntu.com/security/notices/USN-8684-1
+    - https://www.cve.org/CVERecord?id=CVE-2025-15649
+    PublishedDate: '2026-05-27T04:16:23.873Z'
+    LastModifiedDate: '2026-11-10T13:17:31.41Z'
   - VulnerabilityID: CVE-2026-12087
     PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
     PkgName: perl-modules-5.40
@@ -52735,6 +54907,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-13221
     PublishedDate: '2026-07-13T17:16:48.923Z'
     LastModifiedDate: '2026-12-10T18:39:38.87Z'
+  - VulnerabilityID: CVE-2026-148636
+    PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
+    PkgName: perl-modules-5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.1?arch=all&distro=ubuntu-26.04
+      UID: 6014102a494efa49
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148636
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:4b72c81a316badf1969b06d83a906403354fdc7f8d65b1b6c0253411a8a98ded
+    Title: CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to ...
+    Description: |-
+      CPAN::Meta::YAML versions before 0.021 for Perl take quadratic time to load a value containing a long run of whitespace.
+
+      CPAN::Meta::YAML reads and writes a subset of YAML for CPAN Meta files.
+
+      Trailing whitespace is stripped from each scalar value with s/\s*\z//. Because \s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.
+
+      An attacker who can supply a YAML document can exhaust CPU with a single long line.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-1333
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/09/15
+    - https://lists.security.metacpan.org/cve-announce/msg/45730513/
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/changes
+    - https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm
+    - https://www.cve.org/CVERecord?id=CVE-2026-148636
+    PublishedDate: '2026-12-09T20:24:26.977Z'
+    LastModifiedDate: '2026-12-09T21:41:43.33Z'
   - VulnerabilityID: CVE-2026-15534
     PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
     PkgName: perl-modules-5.40
@@ -52844,6 +55056,46 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-19487
     PublishedDate: '2026-08-13T16:17:59.44Z'
     LastModifiedDate: '2026-11-10T13:18:30.413Z'
+  - VulnerabilityID: CVE-2026-40558
+    PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
+    PkgName: perl-modules-5.40
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/perl-modules-5.40@5.40.1-7ubuntu0.1?arch=all&distro=ubuntu-26.04
+      UID: 6014102a494efa49
+    InstalledVersion: 5.40.1-7ubuntu0.1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-40558
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:968494667cba98fed12474e85df139ca5232dbea970c96cd50d6a5827e455c74
+    Title: Net::FTP versions before 3.17 for Perl connect the passive data channe ...
+    Description: |-
+      Net::FTP versions before 3.17 for Perl connect the passive data channel to the address named in the server's PASV reply.
+
+      The pasv method uses the IP address from the server's 227 reply for the data connection and never compares it with the control connection's peer.
+
+      A malicious FTP server can make the client open TCP connections to arbitrary hosts and ports, including internal addresses reachable only from the client.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-918
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/11/29/7
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12%20%28v3.17%29
+    - https://github.com/steve-m-hay/perl-libnet/commit/4e5ce1cfa901a9bc2aad2b635b5434154983ff12.patch
+    - https://metacpan.org/release/SHAY/libnet-3.17/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-40558
+    - https://www.cve.org/CVERecord?id=CVE-2026-40558
+    PublishedDate: '2026-11-29T23:17:02.033Z'
+    LastModifiedDate: '2026-12-04T20:19:40.473Z'
   - VulnerabilityID: CVE-2026-48959
     PkgID: perl-modules-5.40@5.40.1-7ubuntu0.1
     PkgName: perl-modules-5.40
@@ -54777,6 +57029,40 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-49272
     PublishedDate: '2026-11-05T21:18:50.447Z'
     LastModifiedDate: '2026-11-12T20:04:52.377Z'
+  - VulnerabilityID: CVE-2026-145817
+    PkgID: python3-pkg-resources@78.1.1-0.1build1
+    PkgName: python3-pkg-resources
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/python3-pkg-resources@78.1.1-0.1build1?arch=all&distro=ubuntu-26.04
+      UID: 20df5b2ddd93d7aa
+    InstalledVersion: 78.1.1-0.1build1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-145817
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:f28403de4325105ddf98bdc73fd6f6431cb2a18a24940f75428570ada2bedfc7
+    Title: Setuptools through 84.2.1 contains an exclusion bypass vulnerability i ...
+    Description: Setuptools through 84.2.1 contains an exclusion bypass vulnerability in build_py.exclude_data_files and discovery._Filter because exclude_package_data and find_packages patterns use byte-exact fnmatch without Unicode normalization. NFD file or package names on disk fail to match NFC patterns, so author-excluded data files or packages are silently included in published wheels or source distributions.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-176
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/pypa/setuptools/blob/v84.2.1/setuptools/command/build_py.py#L284-L298
+    - https://github.com/pypa/setuptools/blob/v84.2.1/setuptools/discovery.py#L68-L78
+    - https://github.com/pypa/setuptools/pull/5375
+    - https://github.com/pypa/setuptools/pull/5398
+    - https://www.cve.org/CVERecord?id=CVE-2026-145817
+    - https://www.vulncheck.com/advisories/setuptools-through-84.2.1-exclude-pattern-bypass-via-unicode-normalization-mismatch
+    PublishedDate: '2026-12-06T19:16:58.257Z'
+    LastModifiedDate: '2026-12-10T04:17:22.44Z'
   - VulnerabilityID: CVE-2026-59890
     PkgID: python3-pkg-resources@78.1.1-0.1build1
     PkgName: python3-pkg-resources
@@ -54829,6 +57115,40 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-59890
     PublishedDate: '2026-07-08T17:17:27.02Z'
     LastModifiedDate: '2026-10-25T17:10:00.197Z'
+  - VulnerabilityID: CVE-2026-145817
+    PkgID: python3-setuptools@78.1.1-0.1build1
+    PkgName: python3-setuptools
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/python3-setuptools@78.1.1-0.1build1?arch=all&distro=ubuntu-26.04
+      UID: dfec60631a0d5fe5
+    InstalledVersion: 78.1.1-0.1build1
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-145817
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:0aa18df14a85cb258bf505ccbe60dbda5434c2d113556bee474acd3655126e7a
+    Title: Setuptools through 84.2.1 contains an exclusion bypass vulnerability i ...
+    Description: Setuptools through 84.2.1 contains an exclusion bypass vulnerability in build_py.exclude_data_files and discovery._Filter because exclude_package_data and find_packages patterns use byte-exact fnmatch without Unicode normalization. NFD file or package names on disk fail to match NFC patterns, so author-excluded data files or packages are silently included in published wheels or source distributions.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-176
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/pypa/setuptools/blob/v84.2.1/setuptools/command/build_py.py#L284-L298
+    - https://github.com/pypa/setuptools/blob/v84.2.1/setuptools/discovery.py#L68-L78
+    - https://github.com/pypa/setuptools/pull/5375
+    - https://github.com/pypa/setuptools/pull/5398
+    - https://www.cve.org/CVERecord?id=CVE-2026-145817
+    - https://www.vulncheck.com/advisories/setuptools-through-84.2.1-exclude-pattern-bypass-via-unicode-normalization-mismatch
+    PublishedDate: '2026-12-06T19:16:58.257Z'
+    LastModifiedDate: '2026-12-10T04:17:22.44Z'
   - VulnerabilityID: CVE-2026-59890
     PkgID: python3-setuptools@78.1.1-0.1build1
     PkgName: python3-setuptools
@@ -56951,6 +59271,41 @@
     - https://www.vulncheck.com/advisories/uutils-coreutils-0.0.18-before-0.10.0-privilege-escalation-via-setuid
     PublishedDate: '2026-09-18T15:17:22.36Z'
     LastModifiedDate: '2026-09-22T20:25:55.87Z'
+  - VulnerabilityID: CVE-2026-149763
+    PkgID: sudo@1.9.17p2-1ubuntu3
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-1ubuntu3?arch=amd64&distro=ubuntu-26.04
+      UID: e4666e680f22c6ca
+    InstalledVersion: 1.9.17p2-1ubuntu3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-149763
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:915c0fd138a1ed6bd3c120cd1dea1b2674f95f0517626bac695a06f146928a85
+    Title: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ...
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L428-L432
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
+    - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
+    - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://www.cve.org/CVERecord?id=CVE-2026-149763
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
+    PublishedDate: '2026-12-10T19:21:45.38Z'
+    LastModifiedDate: '2026-12-11T17:16:44.043Z'
   - VulnerabilityID: CVE-2026-82474
     PkgID: sudo@1.9.17p2-1ubuntu3
     PkgName: sudo
@@ -57135,6 +59490,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -57276,7 +59633,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: systemd@259.5-0ubuntu3.4
     PkgName: systemd
@@ -57375,6 +59732,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -57516,7 +59875,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: systemd-cryptsetup@259.5-0ubuntu3.4
     PkgName: systemd-cryptsetup
@@ -57615,6 +59974,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -57756,7 +60117,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: systemd-resolved@259.5-0ubuntu3.4
     PkgName: systemd-resolved
@@ -57855,6 +60216,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -57996,7 +60359,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: systemd-sysv@259.5-0ubuntu3.4
     PkgName: systemd-sysv
@@ -58095,6 +60458,8 @@
     - https://access.redhat.com/errata/RHSA-2026:104032
     - https://access.redhat.com/errata/RHSA-2026:104044
     - https://access.redhat.com/errata/RHSA-2026:109533
+    - https://access.redhat.com/errata/RHSA-2026:113828
+    - https://access.redhat.com/errata/RHSA-2026:113830
     - https://access.redhat.com/security/cve/CVE-2026-121876
     - https://bugzilla.redhat.com/2422665
     - https://bugzilla.redhat.com/2422812
@@ -58236,7 +60601,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121876
     - https://www.cve.org/CVERecord?id=CVE-2026-121876
     PublishedDate: '2026-11-12T17:17:29.04Z'
-    LastModifiedDate: '2026-12-08T04:17:43.97Z'
+    LastModifiedDate: '2026-12-12T04:17:28.06Z'
   - VulnerabilityID: CVE-2026-40228
     PkgID: systemd-timesyncd@259.5-0ubuntu3.4
     PkgName: systemd-timesyncd
@@ -59648,7 +62013,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -60958,37 +63323,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: 423dbc761dde88c5
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:f1bded84c633bc1b384eb7515c8227bf108665f6d82e27b3b421c4eedf38b129
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -62092,7 +64426,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -63402,37 +65736,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: ac1266ecdafdb4da
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:4479282858205eb2b91d326e9872e160da948be65b86be07153e0e4e22aa8404
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -64125,7 +66428,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -65435,37 +67738,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: 7a0d35d4cc96a40a
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:d32f34552f0e8a0a725b5552769286b921f0708a088a92342cfa05be92f3dbac
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -66731,7 +69003,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -68041,37 +70313,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: 4dcdcb63b4f9261c
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:72a8e6f8de654d91167614d966cdd458b88380ebb1cf96f0c66b1748b8341286
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -69379,7 +71620,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -71470,37 +73711,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.5
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.5
-      UID: 791524e4b7f3e864
-    InstalledVersion: v1.26.5
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:0c0be541d6327e18bb83a5a440b8c60514f495c44e2f78c859630da7f48020f5
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -72289,7 +74499,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -73599,37 +75809,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.6
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.6
-      UID: 2c6ca19133bf32bb
-    InstalledVersion: v1.26.6
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:8c2f5ad889b75b823368eeea6c4730fab8b364b9efc822f660b0e87e6bdcfee7
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -73723,7 +75902,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -75814,37 +77993,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.5
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.5
-      UID: 26d7064c5de1c97a
-    InstalledVersion: v1.26.5
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:74845f7fa302c18aa68dbfe14b2d31c68c71ed88b6b9e273f72db2fd3060e245
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -77046,7 +79194,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -78356,37 +80504,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: ef422b622be9e7be
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:93826cdc2e7ed2203398e7e54066ce18db860ab49c956eeca690f50b2b3739f1
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -78925,6 +81042,47 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-92542
     PublishedDate: '2026-10-07T17:17:02.58Z'
     LastModifiedDate: '2026-10-08T20:46:35.26Z'
+  - VulnerabilityID: CVE-2026-85280
+    VendorIDs:
+    - GHSA-hwp8-w8pv-xq8f
+    PkgID: github.com/go-openapi/swag/yamlutils@v0.26.1
+    PkgName: github.com/go-openapi/swag/yamlutils
+    PkgIdentifier:
+      PURL: pkg:golang/github.com/go-openapi/swag/yamlutils@v0.26.1
+      UID: a55573bd99668b96
+    InstalledVersion: v0.26.1
+    FixedVersion: 0.27.1
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-85280
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:6ca16b24c050c7eac1fa58ac7813bdf1adbf161be1f9bad5f76aed81523bddcd
+    Title: 'go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON ("billion laughs") (DoS)'
+    Description: go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly expands the subtree referenced by each YAML alias without bounding cumulative alias expansion, and its yamlNode AliasNode handling re-walks and re-expands the aliased node tree on every reference rather than memoizing resolved aliases. An unauthenticated attacker who can supply YAML to an application that uses YAMLToJSON directly or through a go-openapi or go-swagger consumer can submit a compact chain of anchors whose repeated aliases expand disproportionately, exhausting resources and causing a fatal runtime error that terminates the process and its in-flight requests. This issue is fixed in 0.27.1.
+    Severity: HIGH
+    CweIDs:
+    - CWE-776
+    VendorSeverity:
+      ghsa: 3
+    CVSS:
+      ghsa:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+        V40Score: 8.2
+    References:
+    - https://github.com/go-openapi/swag
+    - https://github.com/go-openapi/swag/commit/bba3dcff9adadd0fcfc5a4c424828865baa95ba5
+    - https://github.com/go-openapi/swag/pull/220
+    - https://github.com/go-openapi/swag/releases/tag/v0.27.1
+    - https://github.com/go-openapi/swag/security/advisories/GHSA-hwp8-w8pv-xq8f
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-85280
+    PublishedDate: '2026-12-10T23:17:33.22Z'
+    LastModifiedDate: '2026-12-11T19:18:21.58Z'
   - VulnerabilityID: CVE-2026-116591
     VendorIDs:
     - GHSA-fpmh-frq8-7rj8
@@ -79977,7 +82135,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -81287,37 +83445,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.8
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.8
-      UID: eb512a12bf0d4e8a
-    InstalledVersion: v1.26.8
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:aac1b1c6e57bd0338ff0b0e2748ff729b7c347728163f84df1aa41b67d9cef77
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -82421,7 +84548,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -83731,37 +85858,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.6
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.6
-      UID: 8976fac578b16402
-    InstalledVersion: v1.26.6
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:677b46e014020cd01e9f8566bff6f97f475e5297946d5a4c99f0a7d458c618d8
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -85961,7 +88057,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -88006,37 +90102,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.25.12
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.25.12
-      UID: 81d0a980aae4af20
-    InstalledVersion: v1.25.12
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:5e9db76dfa5f6f7f9ebf526df3af8dc4be979d883d7e8f60988f49540d1325c3
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
@@ -90430,7 +92495,7 @@
     - https://groups.google.com/g/golang-announce/c/66pojueaQek
     - https://groups.google.com/g/golang-nuts/c/K22sG2AYnKU
     - https://linux.oracle.com/cve/CVE-2026-111943.html
-    - https://linux.oracle.com/errata/ELSA-2026-98610.html
+    - https://linux.oracle.com/errata/ELSA-2026-99613.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111943
     - https://pkg.go.dev/vuln/GO-2026-6809
     - https://www.cve.org/CVERecord?id=CVE-2026-111943
@@ -92966,37 +95031,6 @@
     - https://pkg.go.dev/vuln/GO-2026-7039
     PublishedDate: '2026-12-10T22:21:08.75Z'
     LastModifiedDate: '2026-12-10T22:21:08.75Z'
-  - VulnerabilityID: CVE-2026-97050
-    VendorIDs:
-    - GO-2026-7038
-    PkgID: stdlib@v1.26.3
-    PkgName: stdlib
-    PkgIdentifier:
-      PURL: pkg:golang/stdlib@v1.26.3
-      UID: 3dcf59cf5482f2c5
-    InstalledVersion: v1.26.3
-    FixedVersion: 1.27.5
-    Status: fixed
-    Layer:
-      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
-      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
-    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97050
-    DataSource:
-      ID: govulndb
-      Name: The Go Vulnerability Database
-      URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:8d06bf0d075b7892ee13796ad7381d4b1464fc6feccc0f1081a34bb25cff7cd3
-    Title: When using the ReportErrorsWithLegacySemantics(true) option (always se ...
-    Description: When using the ReportErrorsWithLegacySemantics(true) option (always set by encoding/json, off by default in encoding/json/v2), a malicious input could cause decoding to construct a large number of error values, leading to CPU and/or memory consumption disproportionate to the input size.
-    Severity: UNKNOWN
-    References:
-    - https://go.dev/cl/870225
-    - https://go.dev/cl/871243
-    - https://go.dev/issue/83251
-    - https://groups.google.com/g/golang-announce/c/m-SiZ8ZdQyI
-    - https://pkg.go.dev/vuln/GO-2026-7038
-    PublishedDate: '2026-12-10T22:21:08.867Z'
-    LastModifiedDate: '2026-12-10T22:21:08.867Z'
   - VulnerabilityID: CVE-2026-97053
     VendorIDs:
     - GO-2026-7049
