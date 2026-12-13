@@ -1313,7 +1313,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:9c79e6ae09a1daae6292d8ecfaa623b601957880d51598d6b1c
 │                        │       │                   aa88a5bd77930 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : pause UAF from within callback 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1340,7 +1340,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:32c9d81379554868af43e207a5fb9698e06fcb2c1cde0ed5d19
 │                        │       │                   4ab6ceb220e80 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : server-set cookie still aborts cookie jar load 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1367,7 +1367,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:fe83084f3600ffcafbddc36facbbbd667b2150250fb566c5472
 │                        │       │                   fdbddaae9b811 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : libssh2 known hosts prefix match 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1394,6 +1394,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:f4f3d4635cfda98275d2a0a9ce021a07226d1ae9f4cf6c2ebcf
 │                        │       │                   8cbe3abf2a555 
+│                        │       ├ Title           : OpenSSL provider UAF on TLS shutdown 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1420,6 +1421,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:1f16121c4a9b019d94d035e915f7bf2abb56b4d610d6322a4fa
 │                        │       │                   241f242892039 
+│                        │       ├ Title           : TLS session cache diff scheme reuse 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1446,7 +1448,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:efb3eb37a8ea98f978a795cdd2756259aec81da97fd63ff5d7f
 │                        │       │                   301816fef8bd1 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : curl -OJ truncate without filename 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1473,6 +1475,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:6218d50fbd8b462e9f39fa8a3d32d4a38821a4b670016fb7720
 │                        │       │                   a566133922dac 
+│                        │       ├ Title           : OpenSSL provider use-after-free again 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1499,7 +1502,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:fc39f3c57e3e17f41f6320f5699d9b2a6f105b942d24ae43c6b
 │                        │       │                   5914379211fc9 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : upload reader failed redirect UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1526,6 +1529,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:877b591f065c428f49d148301aa8fb33e2d48e623033a9a10e9
 │                        │       │                   6508a4ae957ba 
+│                        │       ├ Title           : pinning bypass with TLS early data 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1552,7 +1556,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:58f009219a811bf9f741e16a5ee85523d0097d04f76e0849793
 │                        │       │                   115fd41a6a02b 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : SCP upload failure ignored 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1579,7 +1583,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:e3999eb21ff29b3517109517865a838f4a3123aa9a4f2f9e866
 │                        │       │                   b473b93c9307e 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : borrowed header list duphandle UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -1873,7 +1877,7 @@
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
-│                        │       │                  CWE-299
+│                        │       │                  CWE-835
 │                        │       ├ VendorSeverity   ╭ amazon: 2 
 │                        │       │                  ├ photon: 2 
 │                        │       │                  ├ redhat: 2 
@@ -1976,9 +1980,9 @@
 │                        │       │                   such as polkit and lead to privilege escalation or loss of
 │                        │       │                    confidentiality and integrity. 
 │                        │       ├ Severity        : HIGH 
-│                        │       ├ CweIDs                                                          
-│                        │       │                  ───────────────────────────────────────────────
-│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-97054
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-345
 │                        │       ├ VendorSeverity   ╭ amazon: 3 
 │                        │       │                  ├ redhat: 3 
 │                        │       │                  ╰ ubuntu: 3 
@@ -3701,7 +3705,7 @@
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98526           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98534           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98633           
-│                        │       │                  https://groups.google.com/g/golang-announce/c/1y3fb2np35U  
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:98640           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98648           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99632           
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-114691     
@@ -3780,7 +3784,7 @@
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:95581           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98526           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98534           
-│                        │       │                  https://access.redhat.com/errata/RHSA-2026:98633           
+│                        │       │                  https://ubuntu.com/security/notices/USN-8935-1             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98640           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:98648           
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99632           
@@ -4209,8 +4213,8 @@
 │                        │       │                  760                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114
 │                        │       │                  466                                                        
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114
-│                        │       │                  467                                                        
+│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-786
+│                        │       │                  60                                                         
 │                        │       │                  https://errata.almalinux.org/9/ALSA-2026-104820.html       
 │                        │       │                                                                             
 │                        │       │                  https://errata.rockylinux.org/RLSA-2026:104820             
@@ -4661,7 +4665,7 @@
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
-│                        │       │                  CWE-79 
+│                        │       │                  CWE-116
 │                        │       │                  CWE-150
 │                        │       ├ VendorSeverity   ╭ alma       : 2 
 │                        │       │                  ├ amazon     : 2 
@@ -6542,7 +6546,7 @@
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ CweIDs                  
 │                        │       │                  ───────
-│                        │       │                  CWE-444
+│                        │       │                  CWE-772
 │                        │       ├ VendorSeverity   ╭ alma       : 3 
 │                        │       │                  ├ azure      : 2 
 │                        │       │                  ├ oracle-oval: 3 
@@ -6680,8 +6684,8 @@
 │                        │       │                  079                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-711
 │                        │       │                  99                                                         
-│                        │       │                  https://bugzilla.redhat.com/2548334                        
-│                        │       │                                                                             
+│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-712
+│                        │       │                  00                                                         
 │                        │       │                  https://errata.almalinux.org/9/ALSA-2026-99715.html        
 │                        │       │                                                                             
 │                        │       │                  https://errata.rockylinux.org/RLSA-2026:99715              
@@ -11566,7 +11570,7 @@
 │                        │       │                  sories/GLIBC-SA-2026-0015                                  
 │                        │       │                  https://ubuntu.com/security/notices/USN-9065-1             
 │                        │       │                                                                             
-│                        │       │                  https://access.redhat.com/errata/RHSA-2026:60390           
+│                        │       │                  https://www.cve.org/CVERecord?id=CVE-2026-18374            
 │                        │       ├ PublishedDate   : 2026-08-27T20:17:03.553Z 
 │                        │       ╰ LastModifiedDate: 2026-09-03T16:43:15.293Z 
 │                        ├ [140] ╭ VulnerabilityID : CVE-2026-84243 
@@ -13029,9 +13033,9 @@
 │                        │       │                   their page and the neighbouring page is either not mapped
 │                        │       │                   or is not readable. 
 │                        │       ├ Severity        : MEDIUM 
-│                        │       ├ CweIDs                                                                        
-│                        │       │                  ─────────────────────────────────────────────────────────────
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-126
 │                        │       ├ VendorSeverity   ╭ redhat: 1 
 │                        │       │                  ╰ ubuntu: 2 
 │                        │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
@@ -13071,7 +13075,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:471f4078635461a623e331f430bf9c864cbdb09ffb0b724c0c0
 │                        │       │                   16ebd6402ce34 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : pause UAF from within callback 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13098,7 +13102,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:102b5fe386f9bbe0639e37e6667b5cd408a70dd6e1afa4a9109
 │                        │       │                   791d466b1f449 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : server-set cookie still aborts cookie jar load 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13125,7 +13129,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:cd5f690f2efcf17bb5facc1444a43bed215844c07ac3bdd8e59
 │                        │       │                   12010fd2782a3 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : libssh2 known hosts prefix match 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13152,6 +13156,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:db06310748b596e3ef6e63f5ae09cd3e5fdd8addcf52dadb78d
 │                        │       │                   c95efced5c4fc 
+│                        │       ├ Title           : OpenSSL provider UAF on TLS shutdown 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13178,6 +13183,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:463ecaa10f56487aa635b4ee4ddb8add875d157f65a01689cc0
 │                        │       │                   82905c378e7c1 
+│                        │       ├ Title           : TLS session cache diff scheme reuse 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13204,7 +13210,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:6a49b5369b2cecd1bfee7fcbe85567ace604ec3effe787ae9c0
 │                        │       │                   fbe3c10afac1a 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : curl -OJ truncate without filename 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13231,6 +13237,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:2beb47f7204ca1a932ed1163be47d4a9c50280e0b13eef2855b
 │                        │       │                   5a709a2cb3cee 
+│                        │       ├ Title           : OpenSSL provider use-after-free again 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13257,7 +13264,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:54ff8ab12986ef058f93741a2ed16a7cdd62bdf9c43449aa76e
 │                        │       │                   ea813d7198b33 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : upload reader failed redirect UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13284,6 +13291,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:d58fb77b42b5c326377482ba7446751edc3f468585aeb815229
 │                        │       │                   ed7ec557b6db2 
+│                        │       ├ Title           : pinning bypass with TLS early data 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13310,7 +13318,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:0e3e9869abf66d311f2ff1c7bf2e2be6acd82286229ec7eb14d
 │                        │       │                   4e226d39ef035 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : SCP upload failure ignored 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13337,7 +13345,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:afa80dc433dca85311d6bd58f95fdc4e10c2912b0e00da4adba
 │                        │       │                   b844e6527ed62 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : borrowed header list duphandle UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13364,7 +13372,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:45648a19c3da7e5c132e89138bddff82a66ba943d61daea3bab
 │                        │       │                   7b2b27436e191 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : pause UAF from within callback 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13391,7 +13399,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:2f5ccafde0a1f6fd011c9d8a345c2c39940e88591f182579141
 │                        │       │                   5c184ad3e87ee 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : server-set cookie still aborts cookie jar load 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13418,7 +13426,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:d13993c1df2c0490d42f7a791ebb1393bf4f809d1057d13edd3
 │                        │       │                   2fc224a03cf55 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : libssh2 known hosts prefix match 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13445,6 +13453,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:3064281931c7fe9b093024b6adf59618f5dca8fbf4f361ccd53
 │                        │       │                   b7e08523936dc 
+│                        │       ├ Title           : OpenSSL provider UAF on TLS shutdown 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13471,6 +13480,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:f31621de264c11c153436f78c4612c1e870a12d2b3802a6c5fd
 │                        │       │                   020deeb67038a 
+│                        │       ├ Title           : TLS session cache diff scheme reuse 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13497,7 +13507,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:551573aed170f6ca5cc8714c042e6a0e796d6670a9a5771a5fa
 │                        │       │                   3873c7fbf7774 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : curl -OJ truncate without filename 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13524,6 +13534,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:07f3a76fa196e646fad134b857b9bb11d8118aa35c59ea558e6
 │                        │       │                   5534cf462e992 
+│                        │       ├ Title           : OpenSSL provider use-after-free again 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13550,7 +13561,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:e7e8ce266caf0c5dc8086c1d0fb7b8e62e015f32930a3165be1
 │                        │       │                   e3c3de611c489 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : upload reader failed redirect UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13577,6 +13588,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:a9e5ff63afea63a061bcb08f14ad393858194c4a70dd1727574
 │                        │       │                   ff9dd339222f4 
+│                        │       ├ Title           : pinning bypass with TLS early data 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13603,7 +13615,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:df1d1b37ba9f02f55de02580e34f9cdb0f97f7b1f822f77335c
 │                        │       │                   5c5d4146c7d74 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : SCP upload failure ignored 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13630,7 +13642,7 @@
 │                        │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
 │                        │       ├ Fingerprint     : sha256:4da430d1cf04bc373b149037d0770af156167bbe97c398a58ad
 │                        │       │                   1245c0251f1ae 
-│                        │       ├ Title           : Title Not Available 
+│                        │       ├ Title           : borrowed header list duphandle UAF 
 │                        │       ├ Description     : [Unknown description] 
 │                        │       ├ Severity        : MEDIUM 
 │                        │       ├ VendorSeverity   ─ ubuntu: 2 
@@ -13887,9 +13899,9 @@
 │                        │       │                    of service as the service waits for a reply that never
 │                        │       │                   arrives, often until a timeout. 
 │                        │       ├ Severity        : MEDIUM 
-│                        │       ├ CweIDs                       
-│                        │       │                  ────────────
-│                        │       │                  GO-2026-7052
+│                        │       ├ CweIDs                  
+│                        │       │                  ───────
+│                        │       │                  CWE-345
 │                        │       ├ VendorSeverity   ╭ amazon: 3 
 │                        │       │                  ├ redhat: 2 
 │                        │       │                  ╰ ubuntu: 2 
@@ -58242,7 +58254,7 @@
 │                        │      │                  advisories/GHSA-q7gw-24fr-5p69                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-128085            
 │                        │      │                                                                              
-│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548339         
+│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-128085            
 │                        │      ├ PublishedDate   : 2026-11-13T19:19:31.193Z 
 │                        │      ╰ LastModifiedDate: 2026-11-18T05:19:02.727Z 
 │                        ├ [5]  ╭ VulnerabilityID : GO-2026-5932 
@@ -60286,9 +60298,9 @@
 │                        │      │                   error when transforming crafted input into a short
 │                        │      │                   destination buffer. 
 │                        │      ├ Severity        : HIGH 
-│                        │      ├ CweIDs                                                                 
-│                        │      │                  ──────────────────────────────────────────────────────
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-128987
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-787
 │                        │      ├ VendorSeverity   ╭ azure : 3 
 │                        │      │                  ├ redhat: 3 
 │                        │      │                  ╰ ubuntu: 2 
@@ -62772,7 +62784,7 @@
 │                        │      │                  https://bugzilla.redhat.com/2548341                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515815           
-│                        │      │                  https://go.dev/issue/82374                                    
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515827           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2515839           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548336           
@@ -64336,10 +64348,10 @@
 │                        │      │                   performed at all. This issue has been patched in version
 │                        │      │                   29.3.1. 
 │                        │      ├ Severity        : MEDIUM 
-│                        │      ├ CweIDs                                               
-│                        │      │                  ────────────────────────────────────
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7049
-│                        │      │                  CWE-266                             
+│                        │      ├ CweIDs                  
+│                        │      │                  ───────
+│                        │      │                  CWE-193
+│                        │      │                  CWE-266
 │                        │      ├ VendorSeverity   ╭ amazon: 2 
 │                        │      │                  ├ ghsa  : 2 
 │                        │      │                  ├ nvd   : 3 
@@ -64572,7 +64584,7 @@
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-116591      
 │                        │      │                  https://advisory.echohq.com/cve/CVE-2026-116591             
 │                        │      │                  https://bugzilla.redhat.com/2561461                         
-│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-116591             
+│                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2561461         
 │                        │      │                  https://creativecommons.org/licenses/by/4.0/                
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-1165
 │                        │      │                  91                                                          
@@ -64682,10 +64694,10 @@
 │                        │      │                  0                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3381
 │                        │      │                  8                                                           
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-105712      
-│                        │      │                                                                              
-│                        │      │                  https://github.com/advisories/GHSA-9w76-549g-prc8           
-│                        │      │                                                                              
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-3983
+│                        │      │                  0                                                           
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5685
+│                        │      │                  3                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5685
 │                        │      │                  8                                                           
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-5685
@@ -65528,7 +65540,7 @@
 │                        │      │                  https://go.dev/issue/82622                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/sqrs2vTx_Xs
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97045          
-│                        │      │                  https://pkg.go.dev/vuln/GO-2026-6866                     
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:35829         
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97045          
 │                        │      ├ PublishedDate   : 2026-10-27T22:19:22.613Z 
 │                        │      ╰ LastModifiedDate: 2026-11-04T17:17:38.33Z 
@@ -65983,7 +65995,7 @@
 │                        │      ├ Severity        : MEDIUM 
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
-│                        │      │                  CWE-444
+│                        │      │                  CWE-405
 │                        │      ├ VendorSeverity   ╭ alma   : 3 
 │                        │      │                  ├ amazon : 3 
 │                        │      │                  ├ bitnami: 3 
@@ -66453,7 +66465,7 @@
 │                        ├ [29] ╭ VulnerabilityID : CVE-2026-94440 
 │                        │      ├ VendorIDs                    
 │                        │      │                  ────────────
-│                        │      │                  GO-2026-6608
+│                        │      │                  GO-2026-6866
 │                        │      ├ PkgID           : stdlib@v1.26.8 
 │                        │      ├ PkgName         : stdlib 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.26.8 
@@ -69416,7 +69428,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78667 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94439 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94440 
+│                        │      │                  GO-2026-6860                                                  
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94444 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94447 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
