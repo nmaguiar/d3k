@@ -1063,7 +1063,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:9c79e6ae09a1daae6292d8ecfaa623b601957880d51598d6b1caa88a5bd77930
-    Title: Title Not Available
+    Title: pause UAF from within callback
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1089,7 +1089,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:32c9d81379554868af43e207a5fb9698e06fcb2c1cde0ed5d194ab6ceb220e80
-    Title: Title Not Available
+    Title: server-set cookie still aborts cookie jar load
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1115,7 +1115,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:fe83084f3600ffcafbddc36facbbbd667b2150250fb566c5472fdbddaae9b811
-    Title: Title Not Available
+    Title: libssh2 known hosts prefix match
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1141,6 +1141,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:f4f3d4635cfda98275d2a0a9ce021a07226d1ae9f4cf6c2ebcf8cbe3abf2a555
+    Title: OpenSSL provider UAF on TLS shutdown
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1166,6 +1167,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:1f16121c4a9b019d94d035e915f7bf2abb56b4d610d6322a4fa241f242892039
+    Title: TLS session cache diff scheme reuse
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1191,7 +1193,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:efb3eb37a8ea98f978a795cdd2756259aec81da97fd63ff5d7f301816fef8bd1
-    Title: Title Not Available
+    Title: curl -OJ truncate without filename
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1217,6 +1219,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:6218d50fbd8b462e9f39fa8a3d32d4a38821a4b670016fb7720a566133922dac
+    Title: OpenSSL provider use-after-free again
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1242,7 +1245,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:fc39f3c57e3e17f41f6320f5699d9b2a6f105b942d24ae43c6b5914379211fc9
-    Title: Title Not Available
+    Title: upload reader failed redirect UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1268,6 +1271,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:877b591f065c428f49d148301aa8fb33e2d48e623033a9a10e96508a4ae957ba
+    Title: pinning bypass with TLS early data
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1293,7 +1297,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:58f009219a811bf9f741e16a5ee85523d0097d04f76e0849793115fd41a6a02b
-    Title: Title Not Available
+    Title: SCP upload failure ignored
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -1319,7 +1323,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:e3999eb21ff29b3517109517865a838f4a3123aa9a4f2f9e866b473b93c9307e
-    Title: Title Not Available
+    Title: borrowed header list duphandle UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9808,7 +9812,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:471f4078635461a623e331f430bf9c864cbdb09ffb0b724c0c016ebd6402ce34
-    Title: Title Not Available
+    Title: pause UAF from within callback
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9834,7 +9838,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:102b5fe386f9bbe0639e37e6667b5cd408a70dd6e1afa4a9109791d466b1f449
-    Title: Title Not Available
+    Title: server-set cookie still aborts cookie jar load
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9860,7 +9864,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:cd5f690f2efcf17bb5facc1444a43bed215844c07ac3bdd8e5912010fd2782a3
-    Title: Title Not Available
+    Title: libssh2 known hosts prefix match
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9886,6 +9890,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:db06310748b596e3ef6e63f5ae09cd3e5fdd8addcf52dadb78dc95efced5c4fc
+    Title: OpenSSL provider UAF on TLS shutdown
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9911,6 +9916,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:463ecaa10f56487aa635b4ee4ddb8add875d157f65a01689cc082905c378e7c1
+    Title: TLS session cache diff scheme reuse
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9936,7 +9942,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:6a49b5369b2cecd1bfee7fcbe85567ace604ec3effe787ae9c0fbe3c10afac1a
-    Title: Title Not Available
+    Title: curl -OJ truncate without filename
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9962,6 +9968,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2beb47f7204ca1a932ed1163be47d4a9c50280e0b13eef2855b5a709a2cb3cee
+    Title: OpenSSL provider use-after-free again
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -9987,7 +9994,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:54ff8ab12986ef058f93741a2ed16a7cdd62bdf9c43449aa76eea813d7198b33
-    Title: Title Not Available
+    Title: upload reader failed redirect UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10013,6 +10020,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:d58fb77b42b5c326377482ba7446751edc3f468585aeb815229ed7ec557b6db2
+    Title: pinning bypass with TLS early data
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10038,7 +10046,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:0e3e9869abf66d311f2ff1c7bf2e2be6acd82286229ec7eb14d4e226d39ef035
-    Title: Title Not Available
+    Title: SCP upload failure ignored
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10064,7 +10072,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:afa80dc433dca85311d6bd58f95fdc4e10c2912b0e00da4adbab844e6527ed62
-    Title: Title Not Available
+    Title: borrowed header list duphandle UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10090,7 +10098,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:45648a19c3da7e5c132e89138bddff82a66ba943d61daea3bab7b2b27436e191
-    Title: Title Not Available
+    Title: pause UAF from within callback
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10116,7 +10124,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2f5ccafde0a1f6fd011c9d8a345c2c39940e88591f1825791415c184ad3e87ee
-    Title: Title Not Available
+    Title: server-set cookie still aborts cookie jar load
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10142,7 +10150,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:d13993c1df2c0490d42f7a791ebb1393bf4f809d1057d13edd32fc224a03cf55
-    Title: Title Not Available
+    Title: libssh2 known hosts prefix match
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10168,6 +10176,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:3064281931c7fe9b093024b6adf59618f5dca8fbf4f361ccd53b7e08523936dc
+    Title: OpenSSL provider UAF on TLS shutdown
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10193,6 +10202,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:f31621de264c11c153436f78c4612c1e870a12d2b3802a6c5fd020deeb67038a
+    Title: TLS session cache diff scheme reuse
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10218,7 +10228,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:551573aed170f6ca5cc8714c042e6a0e796d6670a9a5771a5fa3873c7fbf7774
-    Title: Title Not Available
+    Title: curl -OJ truncate without filename
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10244,6 +10254,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:07f3a76fa196e646fad134b857b9bb11d8118aa35c59ea558e65534cf462e992
+    Title: OpenSSL provider use-after-free again
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10269,7 +10280,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:e7e8ce266caf0c5dc8086c1d0fb7b8e62e015f32930a3165be1e3c3de611c489
-    Title: Title Not Available
+    Title: upload reader failed redirect UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10295,6 +10306,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:a9e5ff63afea63a061bcb08f14ad393858194c4a70dd1727574ff9dd339222f4
+    Title: pinning bypass with TLS early data
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10320,7 +10332,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:df1d1b37ba9f02f55de02580e34f9cdb0f97f7b1f822f77335c5c5d4146c7d74
-    Title: Title Not Available
+    Title: SCP upload failure ignored
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
@@ -10346,7 +10358,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:4da430d1cf04bc373b149037d0770af156167bbe97c398a58ad1245c0251f1ae
-    Title: Title Not Available
+    Title: borrowed header list duphandle UAF
     Description: '[Unknown description]'
     Severity: MEDIUM
     VendorSeverity:
