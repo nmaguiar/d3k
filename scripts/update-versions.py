@@ -27,6 +27,7 @@ PACKAGES = {
     "CONTAINERD_VERSION": ("containerd.io",),
     "COMPOSE_VERSION": ("docker-compose-plugin",),
 }
+GO_RELEASE = re.compile(r"go([1-9]\d*)\.(0|[1-9]\d*)(?:\.(0|[1-9]\d*))?", re.ASCII)
 
 
 def fetch(url):
@@ -55,6 +56,18 @@ def version(value):
     return tuple(int(part or 0) for part in match.groups())
 
 
+def go_version(name):
+    """Compare stable toolchain names, including go1 and pre-1.21 initial releases."""
+    if name == "go1":
+        return (1, 0, 0)
+    match = GO_RELEASE.fullmatch(name) if isinstance(name, str) else None
+    if match:
+        major, minor, patch = match.groups()
+        if patch is not None or (major == "1" and int(minor) < 21):
+            return (int(major), int(minor), int(patch or 0))
+    raise ValueError(f"Unsupported stable Go version: {name!r}")
+
+
 def package_index(arch):
     url = "https://download.docker.com/linux/debian/dists/trixie/stable/binary-" + arch + "/Packages.gz"
     result = {}
@@ -81,22 +94,25 @@ def resolve(values):
 
     # Select the latest stable patch of the existing Go major/minor. Do not
     # change the buildx source version, revision or vendored dependencies.
-    current_go = version(values["BUILDX_GO_VERSION"].removeprefix("go"))
+    locked_go = values["BUILDX_GO_VERSION"]
+    current_go = go_version(locked_go)
     releases = json.loads(fetch("https://go.dev/dl/?mode=json&include=all"))
     candidates = []
     for release in releases:
-        if release.get("stable"):
-            name = release["version"].removeprefix("go")
-            if version(name)[:2] == current_go[:2] and version(name) >= current_go:
-                candidates.append(name)
+        if release.get("stable") is True:
+            name = release.get("version")
+            parsed = go_version(name)
+            if parsed[:2] == current_go[:2] and parsed >= current_go:
+                candidates.append((parsed, name))
     if not candidates:
         raise ValueError("No compatible stable Go patch found")
-    go = max(candidates, key=version)
-    updated["BUILDX_GO_VERSION"] = "go" + go
-    base = re.sub(r"(?<=:)\d+\.\d+\.\d+(?=-)", go, values["BUILDX_GO_BASE"])
-    if base == values["BUILDX_GO_BASE"] and go != values["BUILDX_GO_VERSION"].removeprefix("go"):
+    _, go = max(candidates)
+    updated["BUILDX_GO_VERSION"] = go
+    base = values["BUILDX_GO_BASE"]
+    old_tag = ":" + locked_go.removeprefix("go") + "-"
+    if base.count(old_tag) != 1:
         raise ValueError("Unrecognized Go builder tag")
-    updated["BUILDX_GO_BASE"] = base
+    updated["BUILDX_GO_BASE"] = base.replace(old_tag, ":" + go.removeprefix("go") + "-")
 
     for key in IMAGES:
         tagged = updated[key].split("@", 1)[0]

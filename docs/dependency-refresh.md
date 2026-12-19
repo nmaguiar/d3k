@@ -26,6 +26,9 @@ The automatic refresh covers:
   revisions available on both architectures.
 - The buildx Go compiler: stable patches within its existing major/minor line,
   with a freshly resolved digest for the matching builder image tag.
+  Historical names such as `go1` and `go1.20` use zero for omitted components
+  only during comparison. The lock retains the upstream name. Prereleases
+  are skipped, and malformed stable names stop the refresh even in other series.
 - Digests for the selected Debian, K3s, registry, k3d helper and Trivy image
   tags. Each resolved image index must support both linux/amd64 and linux/arm64.
 
