@@ -8966,6 +8966,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -9300,6 +9301,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -9409,6 +9411,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 3
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -11156,6 +11159,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -11428,6 +11432,7 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -11468,6 +11473,7 @@
     CweIDs:
     - CWE-347
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -11508,6 +11514,7 @@
     CweIDs:
     - CWE-674
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -11547,6 +11554,7 @@
     CweIDs:
     - CWE-307
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -11587,6 +11595,7 @@
     CweIDs:
     - CWE-863
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -11627,6 +11636,7 @@
     CweIDs:
     - CWE-789
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -11667,6 +11677,7 @@
     CweIDs:
     - CWE-289
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -11709,6 +11720,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -11819,6 +11831,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -12313,6 +12326,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -12649,7 +12663,8 @@
       PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: b5a90107454ed975
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -12671,6 +12686,7 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35137
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146837
     PublishedDate: '2026-12-08T22:19:36.537Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
@@ -12681,7 +12697,8 @@
       PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: b5a90107454ed975
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -12725,8 +12742,54 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35092
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146838
     PublishedDate: '2026-12-08T23:18:29.59Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: libc-bin@2.43-2ubuntu2.3
+    PkgName: libc-bin
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-bin@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: b5a90107454ed975
+    InstalledVersion: 2.43-2ubuntu2.3
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:d1fa76716c40c7bf75fbe3da036a0a4a3bea10bfeb801c422e8b1fcae8ff3466
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc-bin@2.43-2ubuntu2.3
@@ -13243,6 +13306,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       photon: 3
       redhat: 2
@@ -13544,6 +13608,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -13880,7 +13945,8 @@
       PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: 7b69c26113a31c8
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -13902,6 +13968,7 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35137
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146837
     PublishedDate: '2026-12-08T22:19:36.537Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
@@ -13912,7 +13979,8 @@
       PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: 7b69c26113a31c8
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -13956,8 +14024,54 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35092
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146838
     PublishedDate: '2026-12-08T23:18:29.59Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: libc-gconv-modules-extra@2.43-2ubuntu2.3
+    PkgName: libc-gconv-modules-extra
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc-gconv-modules-extra@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: 7b69c26113a31c8
+    InstalledVersion: 2.43-2ubuntu2.3
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:7bf34aaa19d2224aa69a34d1554ff564ed6eabc3ac7baae216f420f85041b2ea
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc-gconv-modules-extra@2.43-2ubuntu2.3
@@ -14474,6 +14588,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       photon: 3
       redhat: 2
@@ -14775,6 +14890,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -15111,7 +15227,8 @@
       PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: 521129d431961416
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -15133,6 +15250,7 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35137
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146837
     PublishedDate: '2026-12-08T22:19:36.537Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
@@ -15143,7 +15261,8 @@
       PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
       UID: 521129d431961416
     InstalledVersion: 2.43-2ubuntu2.3
-    Status: affected
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
     Layer:
       Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
       DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
@@ -15187,8 +15306,54 @@
     - https://sourceware.org/bugzilla/show_bug.cgi?id=35092
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036
     - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
     - https://www.cve.org/CVERecord?id=CVE-2026-146838
     PublishedDate: '2026-12-08T23:18:29.59Z'
+    LastModifiedDate: '2026-12-18T23:22:45.91Z'
+  - VulnerabilityID: CVE-2026-148716
+    PkgID: libc6@2.43-2ubuntu2.3
+    PkgName: libc6
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libc6@2.43-2ubuntu2.3?arch=amd64&distro=ubuntu-26.04
+      UID: 521129d431961416
+    InstalledVersion: 2.43-2ubuntu2.3
+    FixedVersion: 2.43-2ubuntu2.9
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-148716
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:408b66e269089ecc8b4f957c131ad58cad0abd47832228847d4d9cb7d18177ca
+    Title: 'glibc: glibc: Denial of Service via malformed DNS response handling'
+    Description: |-
+      An application processing a crafted response from a compromised DNS server with RES_NOAAAA set in the GNU C Library versions 2.36 or later may potentially crash due to a read beyond buffer bounds.
+
+      The __res_noaaaa internal function assumes a well formed DNS response and when it does not receive one, it fails to set its input `result` length variable, leaving it uninitialized.  Subsequently, result processing internal routines may assume an incorrect response buffer length due to that variable being either uninitialized or stale and potentially read beyond the response buffer.  Information from these reads is not user-available, so the worst case impact is an application crash.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-126
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:L
+        V3Score: 6.5
+    References:
+    - http://www.openwall.com/lists/oss-security/2026/12/12/4
+    - https://access.redhat.com/security/cve/CVE-2026-148716
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-148716
+    - https://sourceware.org/bugzilla/show_bug.cgi?id=CVE-2026-148716
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037
+    - https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0037;hb=HEAD
+    - https://ubuntu.com/security/notices/USN-9923-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-148716
+    PublishedDate: '2026-12-11T22:18:18.61Z'
     LastModifiedDate: '2026-12-18T23:22:45.91Z'
   - VulnerabilityID: CVE-2026-18374
     PkgID: libc6@2.43-2ubuntu2.3
@@ -15705,6 +15870,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       photon: 3
       redhat: 2
@@ -16009,6 +16175,8 @@
     - https://access.redhat.com/errata/RHSA-2026:106931
     - https://access.redhat.com/security/cve/CVE-2026-154195
     - https://bugzilla.redhat.com/show_bug.cgi?id=2600585
+    - https://gitlab.com/cryptsetup/cryptsetup/-/commit/aa8aa8e891a36eda2f46fb9e49d09a52b9fcccad
+    - https://gitlab.com/cryptsetup/cryptsetup/-/commit/b9cc0129c9772707e11937223ecc16e0e8f350c6f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-154195
     - https://www.cve.org/CVERecord?id=CVE-2026-154195
     PublishedDate: '2026-12-16T21:22:24.847Z'
@@ -16047,6 +16215,8 @@
     - https://access.redhat.com/errata/RHSA-2026:106931
     - https://access.redhat.com/security/cve/CVE-2026-154197
     - https://bugzilla.redhat.com/show_bug.cgi?id=2600588
+    - https://gitlab.com/cryptsetup/cryptsetup/-/commit/432a2ec61dc38542ce1b7d864467673ee4aa7da6
+    - https://gitlab.com/cryptsetup/cryptsetup/-/commit/c088b437479d5fdae49c8e181216949027ffb635
     - https://nvd.nist.gov/vuln/detail/CVE-2026-154197
     - https://www.cve.org/CVERecord?id=CVE-2026-154197
     PublishedDate: '2026-12-16T21:22:25.157Z'
@@ -21225,6 +21395,41 @@
     - https://www.vulncheck.com/advisories/libexpat-through-2.11.0-null-pointer-dereference-via-entity-cdata-suspension
     PublishedDate: '2026-12-02T02:17:42.857Z'
     LastModifiedDate: '2026-12-02T17:17:33.893Z'
+  - VulnerabilityID: CVE-2026-154165
+    PkgID: libexpat1@2.7.4-1
+    PkgName: libexpat1
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libexpat1@2.7.4-1?arch=amd64&distro=ubuntu-26.04
+      UID: c17b9d4b5a8b1286
+    InstalledVersion: 2.7.4-1
+    FixedVersion: 2.7.4-1ubuntu0.6
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-154165
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:ff3b560a1421fd08cd6bcf238eff5e8a7d20cce4b9a115db3d64a8e25350b6f8
+    Title: libexpat through 2.11.0 contains an out-of-bounds write vulnerabi ...
+    Description: libexpat through 2.11.0 contains an out-of-bounds write vulnerability in doProlog() in lib/xmlparse.c because external entity subparsers share the parent parser's element declaration scaffold state. Attackers can supply documents with external DTDs and parameter entities that cause XML_ROLE_GROUP_CLOSE to underflow scaffLevel, corrupting heap memory and crashing the application.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-787
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L6653-L6662
+    - https://github.com/libexpat/libexpat/blob/R_2_11_0/expat/lib/xmlparse.c#L6743-L6762
+    - https://github.com/libexpat/libexpat/pull/1575
+    - https://ubuntu.com/security/notices/USN-9925-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-154165
+    - https://www.vulncheck.com/advisories/libexpat-through-2.11.0-out-of-bounds-write-in-doprolog-via-shared-dtd-scaffold
+    PublishedDate: '2026-12-16T14:20:11.843Z'
+    LastModifiedDate: '2026-12-16T21:22:23.95Z'
   - VulnerabilityID: CVE-2026-32776
     PkgID: libexpat1@2.7.4-1
     PkgName: libexpat1
@@ -23062,14 +23267,14 @@
     - CWE-476
     VendorSeverity:
       azure: 2
-      oracle-oval: 1
+      oracle-oval: 2
       photon: 2
       ubuntu: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1863
     - https://gnutls.org/security-new.html
     - https://linux.oracle.com/cve/CVE-2026-127039.html
-    - https://linux.oracle.com/errata/ELSA-2026-119875.html
+    - https://linux.oracle.com/errata/ELSA-2026-500763.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-127039
     - https://www.cve.org/CVERecord?id=CVE-2026-127039
     - https://www.openwall.com/lists/oss-security/2026/11/19/3
@@ -23100,14 +23305,14 @@
     - CWE-476
     VendorSeverity:
       azure: 2
-      oracle-oval: 1
+      oracle-oval: 2
       photon: 2
       ubuntu: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1868
     - https://gnutls.org/security-new.html
     - https://linux.oracle.com/cve/CVE-2026-127040.html
-    - https://linux.oracle.com/errata/ELSA-2026-119875.html
+    - https://linux.oracle.com/errata/ELSA-2026-500763.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-127040
     - https://www.cve.org/CVERecord?id=CVE-2026-127040
     - https://www.openwall.com/lists/oss-security/2026/11/19/3
@@ -23399,6 +23604,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -23733,6 +23939,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -23842,6 +24049,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 3
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -25589,6 +25797,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -25861,6 +26070,7 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -25901,6 +26111,7 @@
     CweIDs:
     - CWE-347
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -25941,6 +26152,7 @@
     CweIDs:
     - CWE-674
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -25980,6 +26192,7 @@
     CweIDs:
     - CWE-307
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -26020,6 +26233,7 @@
     CweIDs:
     - CWE-863
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -26060,6 +26274,7 @@
     CweIDs:
     - CWE-789
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -26100,6 +26315,7 @@
     CweIDs:
     - CWE-289
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -26142,6 +26358,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -26252,6 +26469,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -26361,6 +26579,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -26695,6 +26914,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -26804,6 +27024,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 3
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -28551,6 +28772,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -28823,6 +29045,7 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -28863,6 +29086,7 @@
     CweIDs:
     - CWE-347
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -28903,6 +29127,7 @@
     CweIDs:
     - CWE-674
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -28942,6 +29167,7 @@
     CweIDs:
     - CWE-307
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -28982,6 +29208,7 @@
     CweIDs:
     - CWE-863
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -29022,6 +29249,7 @@
     CweIDs:
     - CWE-789
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -29062,6 +29290,7 @@
     CweIDs:
     - CWE-289
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -29104,6 +29333,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -29214,6 +29444,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -29323,6 +29554,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -29657,6 +29889,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -29766,6 +29999,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 3
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -31513,6 +31747,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -31785,6 +32020,7 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -31825,6 +32061,7 @@
     CweIDs:
     - CWE-347
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -31865,6 +32102,7 @@
     CweIDs:
     - CWE-674
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -31904,6 +32142,7 @@
     CweIDs:
     - CWE-307
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -31944,6 +32183,7 @@
     CweIDs:
     - CWE-863
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -31984,6 +32224,7 @@
     CweIDs:
     - CWE-789
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -32024,6 +32265,7 @@
     CweIDs:
     - CWE-289
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -32066,6 +32308,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -32176,6 +32419,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -32285,6 +32529,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -32619,6 +32864,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -32728,6 +32974,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 3
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -34475,6 +34722,7 @@
     VendorSeverity:
       alma: 3
       amazon: 2
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -34747,6 +34995,7 @@
     CweIDs:
     - CWE-405
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -34787,6 +35036,7 @@
     CweIDs:
     - CWE-347
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -34827,6 +35077,7 @@
     CweIDs:
     - CWE-674
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -34866,6 +35117,7 @@
     CweIDs:
     - CWE-307
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -34906,6 +35158,7 @@
     CweIDs:
     - CWE-863
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -34946,6 +35199,7 @@
     CweIDs:
     - CWE-789
     VendorSeverity:
+      azure: 3
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -34986,6 +35240,7 @@
     CweIDs:
     - CWE-289
     VendorSeverity:
+      azure: 2
       redhat: 2
       ubuntu: 2
     CVSS:
@@ -35028,6 +35283,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -35138,6 +35394,7 @@
     VendorSeverity:
       alma: 3
       amazon: 3
+      azure: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -36674,12 +36931,14 @@
     CweIDs:
     - CWE-95
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684%20%280.40%29
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820383/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151128
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2026-151128
     PublishedDate: '2026-12-14T18:20:06.12Z'
@@ -36716,12 +36975,14 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      azure: 2
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c%20%280.40%29
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820385/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151129
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2011-10043
     - https://www.cve.org/CVERecord?id=CVE-2026-151129
@@ -37652,7 +37913,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2208eb2f7b0aef146c02771cf5d3ab1be7165cf64b9969a7aec650c61393c541
-    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
+    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -37675,21 +37936,16 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
-      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
-    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -38278,7 +38534,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:b519b645b2a7c6adca310fa88d9c192c52d3f2a1984fdbd4edd8839ea35a4ef0
-    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
+    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -38301,21 +38557,16 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
-      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
-    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -38904,7 +39155,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:a4c1d136508042f710e3b301524b5cb7624282cdd552f6d742462d1ab7a04241
-    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
+    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -38927,21 +39178,16 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
-      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
-    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -40557,6 +40803,135 @@
     - https://www.vulncheck.com/advisories/sqlite-before-3.54.0-authorizer-bypass-via-insert-into-select-transfer-optimization
     PublishedDate: '2026-12-05T15:17:36.483Z'
     LastModifiedDate: '2026-12-09T20:24:02.463Z'
+  - VulnerabilityID: CVE-2026-154739
+    PkgID: libsqlite3-0@3.46.1-9ubuntu0.2
+    PkgName: libsqlite3-0
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.2?arch=amd64&distro=ubuntu-26.04
+      UID: 43e137998d428fb9
+    InstalledVersion: 3.46.1-9ubuntu0.2
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-154739
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:89d5052cceca0a47243bdcaa8b4932ab661cab75c028071eba05229385286c2d
+    Title: 'sqlite: SQLite: Arbitrary code execution via heap buffer overflow in FTS5 NEAR queries'
+    Description: SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability that allows attackers able to execute SQL to corrupt heap memory via FTS5 tables with pgsz=65536. Attackers can issue a NEAR query whose truncated position list is rewritten past the buffer end in fts5ExprNearIsMatch(), potentially achieving code execution in the host process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-122
+    VendorSeverity:
+      alma: 3
+      oracle-oval: 3
+      redhat: 3
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 7.8
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:120656
+    - https://access.redhat.com/errata/RHSA-2026:121970
+    - https://access.redhat.com/security/cve/CVE-2026-154739
+    - https://bugzilla.redhat.com/2601436
+    - https://bugzilla.redhat.com/2601449
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601436
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601448
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601449
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601457
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2603105
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-152923
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154739
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154740
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154741
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154742
+    - https://errata.almalinux.org/9/ALSA-2026-121970.html
+    - https://errata.rockylinux.org/RLSA-2026:120656
+    - https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_config.c#L937-L941
+    - https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_expr.c#L933-L937
+    - https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L4515-L4524
+    - https://github.com/sqlite/sqlite/commit/2f98790dd224128726c92a5771334d50fbab5f3a
+    - https://linux.oracle.com/cve/CVE-2026-154739.html
+    - https://linux.oracle.com/errata/ELSA-2026-121964.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-154739
+    - https://sqlite.org/bugs/forumpost/9c774e7435
+    - https://sqlite.org/src/info/bbbd431a20
+    - https://www.cve.org/CVERecord?id=CVE-2026-154739
+    - https://www.vulncheck.com/advisories/sqlite-through-3.55.0-heap-buffer-overflow-via-fts5-near-query
+    PublishedDate: '2026-12-17T15:25:50.423Z'
+    LastModifiedDate: '2026-12-17T16:18:52.667Z'
+  - VulnerabilityID: CVE-2026-154740
+    PkgID: libsqlite3-0@3.46.1-9ubuntu0.2
+    PkgName: libsqlite3-0
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/libsqlite3-0@3.46.1-9ubuntu0.2?arch=amd64&distro=ubuntu-26.04
+      UID: 43e137998d428fb9
+    InstalledVersion: 3.46.1-9ubuntu0.2
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-154740
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:cd99b3cbd4ab54a0c9d48c6abd7b71bc507b67a7a29ba20d3156fb0b8230ae37
+    Title: 'sqlite: sqlite: Arbitrary code execution via heap buffer overflow in FTS5'
+    Description: SQLite through 3.55.0 built with FTS5 contains a heap buffer overflow vulnerability in fts5MergePrefixLists() that allows attackers to write past buffer bounds by supplying crafted FTS5 indexes. Attackers can provide a malicious database file or execute SQL building a malformed index, then trigger a prefix MATCH query to achieve code execution in the host process.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-122
+    VendorSeverity:
+      alma: 3
+      oracle-oval: 3
+      redhat: 3
+      rocky: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
+        V3Score: 7.8
+    References:
+    - https://access.redhat.com/errata/RHSA-2026:120656
+    - https://access.redhat.com/errata/RHSA-2026:121970
+    - https://access.redhat.com/security/cve/CVE-2026-154740
+    - https://bugzilla.redhat.com/2601436
+    - https://bugzilla.redhat.com/2601449
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601436
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601448
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601449
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2601457
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2603105
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-152923
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154739
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154740
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154741
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-154742
+    - https://errata.almalinux.org/9/ALSA-2026-121970.html
+    - https://errata.rockylinux.org/RLSA-2026:120656
+    - https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_buffer.c#L188-L196
+    - https://github.com/sqlite/sqlite/blob/version-3.55.0/ext/fts5/fts5_index.c#L6553-L6566
+    - https://github.com/sqlite/sqlite/commit/2e21a28e8d6f579abceae3e995797a866e83356e
+    - https://linux.oracle.com/cve/CVE-2026-154740.html
+    - https://linux.oracle.com/errata/ELSA-2026-121964.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-154740
+    - https://sqlite.org/bugs/forumpost/3004005afe
+    - https://sqlite.org/src/info/89c3edfb3a
+    - https://www.cve.org/CVERecord?id=CVE-2026-154740
+    - https://www.vulncheck.com/advisories/sqlite-through-3.55.0-heap-buffer-overflow-via-fts5-fts5mergeprefixlists
+    PublishedDate: '2026-12-17T15:25:50.68Z'
+    LastModifiedDate: '2026-12-17T17:20:38.293Z'
   - VulnerabilityID: CVE-2026-39113
     PkgID: libsqlite3-0@3.46.1-9ubuntu0.2
     PkgName: libsqlite3-0
@@ -40851,7 +41226,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -40970,7 +41345,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -41107,7 +41482,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -41386,7 +41761,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -41517,7 +41892,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -41649,7 +42024,7 @@
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-35190.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -41777,7 +42152,7 @@
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -41903,7 +42278,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -42025,7 +42400,7 @@
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -42149,7 +42524,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -42282,7 +42657,7 @@
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95690.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://openssl-library.org/news/secadv/20261222.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
@@ -42403,7 +42778,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -42537,7 +42912,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -44581,11 +44956,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246
     - https://errata.almalinux.org/9/ALSA-2026-121299.html
-    - https://errata.rockylinux.org/RLSA-2026:118837
+    - https://errata.rockylinux.org/RLSA-2026:121299
     - https://github.com/Hexxit6/lpe-prefix-symlink
     - https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157
     - https://linux.oracle.com/cve/CVE-2026-150246.html
-    - https://linux.oracle.com/errata/ELSA-2026-121299.html
+    - https://linux.oracle.com/errata/ELSA-2026-121604.html
     - https://lists.debian.org/debian-lts-announce/2026/12/msg00033.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-150246
     - https://ubuntu.com/security/notices/USN-9867-1
@@ -46681,7 +47056,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-109348.html
     - https://errata.rockylinux.org/RLSA-2026:109348
     - https://linux.oracle.com/cve/CVE-2026-124851.html
-    - https://linux.oracle.com/errata/ELSA-2026-116527.html
+    - https://linux.oracle.com/errata/ELSA-2026-120435.html
     - https://lists.debian.org/debian-lts-announce/2026/11/msg00073.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124851
     - https://ubuntu.com/security/notices/USN-9627-1
@@ -46918,11 +47293,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246
     - https://errata.almalinux.org/9/ALSA-2026-121299.html
-    - https://errata.rockylinux.org/RLSA-2026:118837
+    - https://errata.rockylinux.org/RLSA-2026:121299
     - https://github.com/Hexxit6/lpe-prefix-symlink
     - https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157
     - https://linux.oracle.com/cve/CVE-2026-150246.html
-    - https://linux.oracle.com/errata/ELSA-2026-121299.html
+    - https://linux.oracle.com/errata/ELSA-2026-121604.html
     - https://lists.debian.org/debian-lts-announce/2026/12/msg00033.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-150246
     - https://ubuntu.com/security/notices/USN-9867-1
@@ -49129,7 +49504,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49248,7 +49623,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49385,7 +49760,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49664,7 +50039,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49795,7 +50170,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -49927,7 +50302,7 @@
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-35190.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -50055,7 +50430,7 @@
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -50181,7 +50556,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -50303,7 +50678,7 @@
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -50427,7 +50802,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -50560,7 +50935,7 @@
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95690.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://openssl-library.org/news/secadv/20261222.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
@@ -50681,7 +51056,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -50815,7 +51190,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -52613,7 +52988,7 @@
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -52732,7 +53107,7 @@
     - https://github.com/openssl/openssl/pull/33544
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -52869,7 +53244,7 @@
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -53148,7 +53523,7 @@
     - https://github.com/openssl/openssl/pull/33546
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -53279,7 +53654,7 @@
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -53411,7 +53786,7 @@
     - https://github.com/openssl/openssl/commit/ade64619df04056b3e5fd1c1befe9425a7c80eb6
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-35190.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-35190
     - https://openssl-library.org/news/secadv/20261117.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-35190
@@ -53539,7 +53914,7 @@
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-84785
@@ -53665,7 +54040,7 @@
     - https://github.com/openssl/openssl/pull/33634
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
     - https://openssl-library.org/news/secadv/20261124.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -53787,7 +54162,7 @@
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-88822
@@ -53911,7 +54286,7 @@
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -54044,7 +54419,7 @@
     - https://github.com/openssl/openssl/pull/33729%20%284.0%2C%203.5%20branch%29
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95690.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95690
     - https://openssl-library.org/news/secadv/20261222.txt
     - https://www.cve.org/CVERecord?id=CVE-2026-95690
@@ -54165,7 +54540,7 @@
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -54299,7 +54674,7 @@
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
-    - https://linux.oracle.com/errata/ELSA-2026-500743.html
+    - https://linux.oracle.com/errata/ELSA-2026-500758.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
     - https://ubuntu.com/security/notices/USN-9466-1
@@ -55903,11 +56278,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246
     - https://errata.almalinux.org/9/ALSA-2026-121299.html
-    - https://errata.rockylinux.org/RLSA-2026:118837
+    - https://errata.rockylinux.org/RLSA-2026:121299
     - https://github.com/Hexxit6/lpe-prefix-symlink
     - https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157
     - https://linux.oracle.com/cve/CVE-2026-150246.html
-    - https://linux.oracle.com/errata/ELSA-2026-121299.html
+    - https://linux.oracle.com/errata/ELSA-2026-121604.html
     - https://lists.debian.org/debian-lts-announce/2026/12/msg00033.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-150246
     - https://ubuntu.com/security/notices/USN-9867-1
@@ -56657,12 +57032,14 @@
     CweIDs:
     - CWE-95
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684%20%280.40%29
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820383/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151128
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2026-151128
     PublishedDate: '2026-12-14T18:20:06.12Z'
@@ -56699,12 +57076,14 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      azure: 2
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c%20%280.40%29
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820385/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151129
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2011-10043
     - https://www.cve.org/CVERecord?id=CVE-2026-151129
@@ -57737,12 +58116,14 @@
     CweIDs:
     - CWE-95
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684%20%280.40%29
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820383/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151128
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2026-151128
     PublishedDate: '2026-12-14T18:20:06.12Z'
@@ -57779,12 +58160,14 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      azure: 2
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c%20%280.40%29
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820385/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151129
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2011-10043
     - https://www.cve.org/CVERecord?id=CVE-2026-151129
@@ -58817,12 +59200,14 @@
     CweIDs:
     - CWE-95
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684%20%280.40%29
     - https://github.com/jib/module-load/commit/bbffd45e84e217201414ddf382af1766fdff2684.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820383/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151128
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2026-151128
     PublishedDate: '2026-12-14T18:20:06.12Z'
@@ -58859,12 +59244,14 @@
     CweIDs:
     - CWE-22
     VendorSeverity:
+      azure: 2
       ubuntu: 2
     References:
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c%20%280.40%29
     - https://github.com/jib/module-load/commit/3caca1b990e6222f7c3f0ec64474d1e89bec7c1c.patch
     - https://lists.security.metacpan.org/cve-announce/msg/45820385/
     - https://metacpan.org/release/BINGOS/Module-Load-0.40/changes
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-151129
     - https://ubuntu.com/security/notices/USN-9884-1
     - https://www.cve.org/CVERecord?id=CVE-2011-10043
     - https://www.cve.org/CVERecord?id=CVE-2026-151129
@@ -61469,7 +61856,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:84bb7d697282bc97cb0fe80d3ef561d6ebb06546af691973fa18a75bc9a4d058
-    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
+    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -61492,21 +61879,16 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
-      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
-    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -62095,7 +62477,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2766bb1d5ed6865c8f96d7f06793a342af9cddcd7e2d4d3262e41f3f3f33aac8
-    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
+    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -62118,21 +62500,16 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
-      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
-      redhat:
-        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
-        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
-    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -63308,6 +63685,73 @@
     - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
     PublishedDate: '2026-12-11T17:20:48.707Z'
     LastModifiedDate: '2026-12-11T20:28:11.37Z'
+  - VulnerabilityID: CVE-2026-155025
+    PkgID: sudo@1.9.17p2-1ubuntu3
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-1ubuntu3?arch=amd64&distro=ubuntu-26.04
+      UID: e4666e680f22c6ca
+    InstalledVersion: 1.9.17p2-1ubuntu3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-155025
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:79fd1492ff931cc6cc70aa51f6202d997c853e33c93d6595184188bd9edf804d
+    Title: Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in th ...
+    Description: Sudo 1.9.9 through 1.9.17p2 contains a double free vulnerability in the DSO-based command intercept implementation in src/exec_intercept.c. Local users running commands under intercept or log_subcmds policies can skip the InterceptHello exchange to trigger use-after-free and double free, corrupting heap memory and crashing sudo.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-415
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219
+    - https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763
+    - https://www.cve.org/CVERecord?id=CVE-2026-155025
+    - https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-17p2-double-free-via-dso-based-intercept-cleanup
+    PublishedDate: '2026-12-17T15:26:17.117Z'
+    LastModifiedDate: '2026-12-17T16:35:40.943Z'
+  - VulnerabilityID: CVE-2026-155918
+    PkgID: sudo@1.9.17p2-1ubuntu3
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-1ubuntu3?arch=amd64&distro=ubuntu-26.04
+      UID: e4666e680f22c6ca
+    InstalledVersion: 1.9.17p2-1ubuntu3
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-155918
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:90278ed22ca76167cc31c690a02263bf95ccee60ec2e52da6d1fe8d1d9b7f639
+    Title: Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerabil ...
+    Description: Sudo 1.8.6 through 1.9.17p2 contains a privilege escalation vulnerability that allows local users to bypass site Defaults settings because sudo_sss_getdefs() treats failed SSSD cn=defaults queries as non-fatal. Users with an SSSD sudo rule can freeze their sudo process via the cgroup v2 freezer until sssd_sudo drops the connection, losing runas_default and running commands as root.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-636
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sssd.c#L759-L774
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/plugins/sudoers/sudoers.c#L247-L254
+    - https://github.com/sudo-project/sudo/commit/202323bcec3d0b150a24e0f50873ffc98e55ee74
+    - https://github.com/sudo-project/sudo/commit/f18a2a7479d03cb101b9850ac7cec35c42ac3a3b
+    - https://www.cve.org/CVERecord?id=CVE-2026-155918
+    - https://www.vulncheck.com/advisories/sudo-1.8.6-through-1.9-17p2-privilege-escalation-via-sssd-defaults-query-failure
+    PublishedDate: '2026-12-18T21:18:28.66Z'
+    LastModifiedDate: '2026-12-21T15:36:44.427Z'
   - VulnerabilityID: CVE-2026-82474
     PkgID: sudo@1.9.17p2-1ubuntu3
     PkgName: sudo
@@ -63834,11 +64278,11 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-150246
     - https://errata.almalinux.org/9/ALSA-2026-121299.html
-    - https://errata.rockylinux.org/RLSA-2026:118837
+    - https://errata.rockylinux.org/RLSA-2026:121299
     - https://github.com/Hexxit6/lpe-prefix-symlink
     - https://gitlab.freedesktop.org/accountsservice/accountsservice/-/work_items/157
     - https://linux.oracle.com/cve/CVE-2026-150246.html
-    - https://linux.oracle.com/errata/ELSA-2026-121299.html
+    - https://linux.oracle.com/errata/ELSA-2026-121604.html
     - https://lists.debian.org/debian-lts-announce/2026/12/msg00033.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-150246
     - https://ubuntu.com/security/notices/USN-9867-1
@@ -65211,6 +65655,47 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-83557
     PublishedDate: '2026-09-01T15:17:37.987Z'
     LastModifiedDate: '2026-09-08T19:29:32.2Z'
+  - VulnerabilityID: CVE-2026-142242
+    VendorIDs:
+    - GHSA-j78m-9g88-c867
+    PkgName: io.jsonwebtoken:jjwt-impl
+    PkgPath: opt/oaf/openaf.jar
+    PkgIdentifier:
+      PURL: pkg:maven/io.jsonwebtoken/jjwt-impl@0.13.0
+      UID: f964ae3c19ae2f88
+    InstalledVersion: 0.13.0
+    Status: affected
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-142242
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Maven
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Amaven
+    Fingerprint: sha256:524effd32e5e5f6f34697cc82377984f290c3eff48436ba549613bbcd17e1588
+    Title: JWT vulnerable to memory exhaustion through unbounded JWE decompression
+    Description: JJWT through 0.13.0 contains an unbounded decompression vulnerability in DefaultJwtParser that allows unauthenticated remote attackers to exhaust memory by submitting highly compressible JWEs. Attackers who know the recipient's public key can craft small DEF or GZIP compressed JWEs using RSA-OAEP, RSA1_5 or ECDH-ES that inflate to hundreds of megabytes, causing OutOfMemoryError and denial of service.
+    Severity: HIGH
+    CweIDs:
+    - CWE-409
+    VendorSeverity:
+      ghsa: 3
+    CVSS:
+      ghsa:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N
+        V3Score: 5.9
+        V40Score: 8.2
+    References:
+    - https://github.com/jwtk/jjwt
+    - https://github.com/jwtk/jjwt/blob/0.13.0/impl/src/main/java/io/jsonwebtoken/impl/DefaultJwtParser.java#L567-L591
+    - https://github.com/jwtk/jjwt/blob/0.13.0/impl/src/main/java/io/jsonwebtoken/impl/compression/AbstractCompressionAlgorithm.java#L153-L168
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-142242
+    - https://www.vulncheck.com/advisories/jjwt-through-0.13.0-memory-exhaustion-via-unbounded-jwe-payload-decompression
+    PublishedDate: '2026-12-02T17:17:48.28Z'
+    LastModifiedDate: '2026-12-04T16:29:40.94Z'
 - Target: usr/bin/docker
   Class: lang-pkgs
   Type: gobinary
@@ -75148,6 +75633,65 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-56851
     PublishedDate: '2026-10-07T18:17:20.903Z'
     LastModifiedDate: '2026-10-08T21:35:53.89Z'
+  - VulnerabilityID: CVE-2026-63308
+    VendorIDs:
+    - GHSA-5gjx-96wq-c8r2
+    PkgID: helm.sh/helm/v4@v4.2.4
+    PkgName: helm.sh/helm/v4
+    PkgIdentifier:
+      PURL: pkg:golang/helm.sh/helm/v4@v4.2.4
+      UID: 542c4d76d9a07e13
+    InstalledVersion: v4.2.4
+    FixedVersion: 4.3.0
+    Status: fixed
+    Layer:
+      Digest: sha256:e773d3e19fa734b1b427f77cf364d57a7503c6aa487db3e6bf484fead2c604d6
+      DiffID: sha256:583cb57a7a8d865ac0dedb2159cd48593b02804d9db11805c0077fc9f6189fb0
+    SeveritySource: ghsa
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-63308
+    DataSource:
+      ID: ghsa
+      Name: GitHub Security Advisory Go
+      URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
+    Fingerprint: sha256:a8e03d2ace230a2e010271bbaaee38d5508942b7d437fd9aa39191596d83ee19
+    Title: 'Helm: Helm: Denial of Service via malformed chart files'
+    Description: Helm through 4.2.3, fixed in commit ba6c9a2, contains a denial of service vulnerability in the Files.Lines template helper in pkg/engine/files.go that allows attackers to trigger an index out of range panic by including zero-length byte slices in chart files. Attackers can include empty files in Helm charts to cause deterministic render failures across template, install, upgrade, lint, and SDK Engine.Render operations.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-129
+    VendorSeverity:
+      azure: 2
+      bitnami: 2
+      ghsa: 2
+      nvd: 2
+      redhat: 2
+    CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+        V40Score: 5.3
+      ghsa:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N
+        V3Score: 4.3
+        V40Score: 5.3
+      nvd:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L
+        V3Score: 4.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-63308
+    - https://github.com/helm/helm
+    - https://github.com/helm/helm/commit/ba6c9a29efa7bf9198dad6a5ec12b4fb30c96017
+    - https://github.com/helm/helm/issues/32279
+    - https://github.com/helm/helm/pull/32290
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-63308
+    - https://www.cve.org/CVERecord?id=CVE-2026-63308
+    - https://www.vulncheck.com/advisories/chat2db-insecure-direct-object-reference-via-get-api-connection-datasource
+    - https://www.vulncheck.com/advisories/helm-files-lines-denial-of-service-via-empty-chart-files
+    PublishedDate: '2026-07-17T17:17:17.577Z'
+    LastModifiedDate: '2026-10-29T21:17:29.29Z'
   - VulnerabilityID: CVE-2026-50163
     VendorIDs:
     - GHSA-fxhp-mv3v-67qp
@@ -85229,12 +85773,13 @@
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
     Fingerprint: sha256:6ca16b24c050c7eac1fa58ac7813bdf1adbf161be1f9bad5f76aed81523bddcd
-    Title: 'go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON ("billion laughs") (DoS)'
+    Title: CVE-2026-85280 affecting package kubevirt-openvmm for versions less than 1.9.0-5
     Description: go-openapi swag provides utility packages used by go-openapi projects. Prior to 0.27.1, yamlutils.YAMLToJSON repeatedly expands the subtree referenced by each YAML alias without bounding cumulative alias expansion, and its yamlNode AliasNode handling re-walks and re-expands the aliased node tree on every reference rather than memoizing resolved aliases. An unauthenticated attacker who can supply YAML to an application that uses YAMLToJSON directly or through a go-openapi or go-swagger consumer can submit a compact chain of anchors whose repeated aliases expand disproportionately, exhausting resources and causing a fatal runtime error that terminates the process and its in-flight requests. This issue is fixed in 0.27.1.
     Severity: HIGH
     CweIDs:
     - CWE-776
     VendorSeverity:
+      azure: 3
       ghsa: 3
     CVSS:
       ghsa:
