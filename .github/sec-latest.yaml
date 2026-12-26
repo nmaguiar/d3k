@@ -37913,7 +37913,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2208eb2f7b0aef146c02771cf5d3ab1be7165cf64b9969a7aec650c61393c541
-    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
+    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -37936,16 +37936,21 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
+      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
+    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -38534,7 +38539,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:b519b645b2a7c6adca310fa88d9c192c52d3f2a1984fdbd4edd8839ea35a4ef0
-    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
+    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -38557,16 +38562,21 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
+      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
+    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -39155,7 +39165,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:a4c1d136508042f710e3b301524b5cb7624282cdd552f6d742462d1ab7a04241
-    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
+    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -39178,16 +39188,21 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
+      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
+    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -40828,11 +40843,15 @@
     - CWE-122
     VendorSeverity:
       alma: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
+        V40Score: 8.5
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.8
@@ -40893,11 +40912,15 @@
     - CWE-122
     VendorSeverity:
       alma: 3
+      bitnami: 3
       oracle-oval: 3
       redhat: 3
       rocky: 3
       ubuntu: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N
+        V40Score: 8.5
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
         V3Score: 7.8
@@ -61856,7 +61879,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:84bb7d697282bc97cb0fe80d3ef561d6ebb06546af691973fa18a75bc9a4d058
-    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
+    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -61879,16 +61902,21 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
+      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
+    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
@@ -62477,7 +62505,7 @@
       Name: Ubuntu CVE Tracker
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:2766bb1d5ed6865c8f96d7f06793a342af9cddcd7e2d4d3262e41f3f3f33aac8
-    Title: A remote, unauthenticated TLS client can make a server crash or call t ...
+    Title: 'python: Use-after-free of a server-side SSLContext when sni_callback switches contexts'
     Description: |-
       A remote, unauthenticated TLS client can make a server crash or call
       through a freed pointer if its sni_callback assigns a different context to
@@ -62500,16 +62528,21 @@
       bitnami: 4
       oracle-oval: 2
       photon: 3
+      redhat: 3
       rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N
         V40Score: 9.2
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
+        V3Score: 8.1
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/30/17
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/errata/RHSA-2026:98511
+    - https://access.redhat.com/security/cve/CVE-2026-19445
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
     - https://bugzilla.redhat.com/2544138
