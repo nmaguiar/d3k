@@ -7783,100 +7783,53 @@
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118041          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118042          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118043          
-│                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-970
-│                        │       │                  31                                                         
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:118044          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118048          
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118051          
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:97811           
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99624           
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99625           
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99715           
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:99716           
-│                        │       │                                                                             
 │                        │       │                  https://access.redhat.com/security/cve/CVE-2026-112316     
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478440                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478445                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478446                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478447                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478448                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478449                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478672                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478684                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2478792                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2479209                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2479231                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2479331                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2479394                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2479403                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2548269                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2563453                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2563461                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/2569161                        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478440        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478445        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478446        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478447        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478448        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478449        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478672        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478684        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2478792        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479209        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479231        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479331        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479394        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2479403        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548262        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548269        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563453        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2563461        
-│                        │       │                                                                             
 │                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2569161        
-│                        │       │                                                                             
 │                        │       │                  https://creativecommons.org/licenses/by/4.0/               
-│                        │       │                                                                             
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107
 │                        │       │                  364                                                        
 │                        │       │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107
@@ -8215,7 +8168,7 @@
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:112702          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:112708          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:112770          
-│                        │       │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548338        
+│                        │       │                  https://access.redhat.com/errata/RHSA-2026:112771          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:112772          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118039          
 │                        │       │                  https://access.redhat.com/errata/RHSA-2026:118041          
@@ -12742,7 +12695,7 @@
 │                        │       │                           ╰ V3Score : 4.8 
 │                        │       ├ References                                                                  
 │                        │       │                  ───────────────────────────────────────────────────────────
-│                        │       │                  https://advisory.echohq.com/cve/CVE-2026-97045             
+│                        │       │                  https://access.redhat.com/security/cve/CVE-2026-115819     
 │                        │       │                  https://nvd.nist.gov/vuln/detail/CVE-2026-115819           
 │                        │       │                  https://sourceware.org/bugzilla/show_bug.cgi?id=34989      
 │                        │       │                  https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advi
@@ -63829,7 +63782,7 @@
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-97047             
 │                        │      │                                                                              
-│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-162186            
+│                        │      │                  https://pkg.go.dev/vuln/GO-2026-7052                        
 │                        │      │                                                                              
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-97047             
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.54Z 
@@ -64448,7 +64401,7 @@
 │                        │      │                  SA-fpmh-frq8-7rj8                                           
 │                        │      │                  https://linux.oracle.com/cve/CVE-2026-116591.html           
 │                        │      │                                                                              
-│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-99172.html        
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:98525            
 │                        │      │                                                                              
 │                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-116591            
 │                        │      │                                                                              
@@ -66252,10 +66205,8 @@
 │                        │      │                            ╰ V3Score : 7.5 
 │                        │      ├ References                                                                   
 │                        │      │                  ────────────────────────────────────────────────────────────
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-7866
-│                        │      │                  7                                                           
+│                        │      │                  https://advisory.echohq.com/cve/CVE-2026-97047              
 │                        │      │                  https://github.com/golang/go/issues/82948                   
-│                        │      │                                                                              
 │                        │      │                  https://github.com/golang/net/commit/b0d03812f6bfadbe84b1390
 │                        │      │                  4075ed846bc851f4d%20%28v0.64.0%29                           
 │                        │      │                  https://go.dev/cl/862201                                    
@@ -67136,7 +67087,7 @@
 │                               │                  https://bugzilla.redhat.com/2571452                          
 │                               │                  https://bugzilla.redhat.com/2571453                          
 │                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571442          
-│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548337          
+│                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571443          
 │                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571444          
 │                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571445          
 │                               │                  https://bugzilla.redhat.com/show_bug.cgi?id=2571446          
@@ -69282,7 +69233,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-94448 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97030 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
-│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97032 
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-105437
 │                        │      │                  https://errata.almalinux.org/8/ALSA-2026-86203.html           
 │                        │      │                  https://errata.rockylinux.org/RLSA-2026:86196                 
 │                        │      │                  https://go.dev/cl/839866                                      
@@ -71844,9 +71795,9 @@
 │                        │      ├ PublishedDate   : 2026-12-10T22:21:08.41Z 
 │                        │      ╰ LastModifiedDate: 2026-12-18T23:23:48.647Z 
 │                        ├ [7]  ╭ VulnerabilityID : CVE-2026-97048 
-│                        │      ├ VendorIDs                    
-│                        │      │                  ────────────
-│                        │      │                  GO-2026-7037
+│                        │      ├ VendorIDs                                                            
+│                        │      │                  ────────────────────────────────────────────────────
+│                        │      │                  https://linux.oracle.com/errata/ELSA-2026-98610.html
 │                        │      ├ PkgID           : stdlib@v1.26.9 
 │                        │      ├ PkgName         : stdlib 
 │                        │      ├ PkgIdentifier    ╭ PURL: pkg:golang/stdlib@v1.26.9 
@@ -75517,7 +75468,7 @@
 │                        │      ├ Severity        : MEDIUM 
 │                        │      ├ CweIDs                  
 │                        │      │                  ───────
-│                        │      │                  CWE-407
+│                        │      │                  CWE-405
 │                        │      ├ VendorSeverity   ╭ alma       : 3 
 │                        │      │                  ├ amazon     : 3 
 │                        │      │                  ├ azure      : 3 
@@ -76109,7 +76060,7 @@
 │                        │      │                  https://access.redhat.com/security/cve/CVE-2026-97030         
 │                        │      │                  https://bugzilla.redhat.com/2548334                           
 │                        │      │                  https://bugzilla.redhat.com/2548336                           
-│                        │      │                  https://bugzilla.redhat.com/2548344                           
+│                        │      │                  https://bugzilla.redhat.com/2515840                           
 │                        │      │                  https://bugzilla.redhat.com/2556068                           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548334           
 │                        │      │                  https://bugzilla.redhat.com/show_bug.cgi?id=2548335           
@@ -81960,7 +81911,7 @@
 │                        │      │                  https://go.dev/cl/826504                                 
 │                        │      │                  https://go.dev/issue/81316                               
 │                        │      │                  https://groups.google.com/g/golang-announce/c/1y3fb2np35U
-│                        │      │                  https://nvd.nist.gov/vuln/detail/CVE-2026-78662          
+│                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-111943         
 │                        │      │                  https://pkg.go.dev/vuln/GO-2026-6354                     
 │                        │      │                  https://www.cve.org/CVERecord?id=CVE-2026-78662          
 │                        │      ├ PublishedDate   : 2026-09-02T20:17:37.167Z 
@@ -82066,7 +82017,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33183            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33524            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:33531            
-│                        │      │                  https://access.redhat.com/security/cve/CVE-2026-113408      
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:34342            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:34357            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:34359            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:34364            
@@ -82125,7 +82076,7 @@
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42240            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42644            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:42796            
-│                        │      │                  https://go.dev/cl/870223                                    
+│                        │      │                  https://access.redhat.com/errata/RHSA-2026:42852            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43038            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43052            
 │                        │      │                  https://access.redhat.com/errata/RHSA-2026:43692            
@@ -82462,7 +82413,7 @@
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33818 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56853 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56858 
-│                        │      │                  https://errata.rockylinux.org/RLSA-2026:113965                
+│                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56860 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-56862 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-78669 
 │                        │      │                  https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97031 
@@ -87151,7 +87102,7 @@
                          │      ├ Severity        : MEDIUM 
                          │      ├ CweIDs                  
                          │      │                  ───────
-                         │      │                  CWE-476
+                         │      │                  CWE-190
                          │      ├ VendorSeverity   ─ ghsa: 2 
                          │      ├ CVSS             ─ ghsa ╭ V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/V
                          │      │                         │            I:N/VA:L/SC:N/SI:N/SA:N 
